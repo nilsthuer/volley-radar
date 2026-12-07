@@ -47,6 +47,15 @@ export const THURINGIA_CITIES: CityLocation[] = [
   { name: 'Görlitz', zip: '02826', lat: 51.1506, lng: 14.9687, state: 'Sachsen' },
   { name: 'Bautzen', zip: '02625', lat: 51.1813, lng: 14.4241, state: 'Sachsen' },
   { name: 'Meißen', zip: '01662', lat: 51.1636, lng: 13.4775, state: 'Sachsen' },
+  { name: 'Borna', zip: '04552', lat: 51.1239, lng: 12.4978, state: 'Sachsen' },
+  { name: 'Markkleeberg', zip: '04416', lat: 51.2775, lng: 12.3714, state: 'Sachsen' },
+  { name: 'Coswig', zip: '01640', lat: 51.1322, lng: 13.5819, state: 'Sachsen' },
+  { name: 'Radebeul', zip: '01445', lat: 51.1047, lng: 13.6611, state: 'Sachsen' },
+  { name: 'Sebnitz', zip: '01855', lat: 50.9719, lng: 14.2739, state: 'Sachsen' },
+  { name: 'Zittau', zip: '02763', lat: 50.8975, lng: 14.8072, state: 'Sachsen' },
+  { name: 'Annaberg-Buchholz', zip: '09456', lat: 50.5792, lng: 13.0022, state: 'Sachsen' },
+  { name: 'Aue-Bad Schlema', zip: '08280', lat: 50.5861, lng: 12.7019, state: 'Sachsen' },
+  { name: 'Limbach-Oberfrohna', zip: '09212', lat: 50.8586, lng: 12.7625, state: 'Sachsen' },
 ];
 
 export const GERMAN_STATES = [
