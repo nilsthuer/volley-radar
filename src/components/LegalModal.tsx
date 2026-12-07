@@ -34,30 +34,41 @@ export function LegalModal({ mode, onClose }: LegalModalProps) {
         <div className="space-y-4 p-6 text-xs leading-relaxed text-slate-600">
           {mode === 'impressum' ? (
             <>
-              <div className="rounded-xl border border-amber-200 bg-amber-50 p-3 text-amber-900">
-                <strong>Hinweis vor Veröffentlichung:</strong> Bitte trage in{' '}
-                <code className="rounded bg-amber-100 px-1 py-0.5 font-semibold">
-                  src/components/LegalModal.tsx
-                </code>{' '}
-                deinen echten Namen, deine ladungsfähige Anschrift und E-Mail ein.
-              </div>
               <div>
                 <h3 className="font-display text-sm font-bold text-slate-900">
                   Angaben gemäß § 5 DDG
                 </h3>
                 <p className="mt-1">
-                  [Dein Vor- und Nachname]
+                  Nils Peukert
                   <br />
-                  [Deine Straße & Hausnummer]
+                  August-Deinhardt-Weg 3
                   <br />
-                  [PLZ] Erfurt, Deutschland
+                  99098 Erfurt
+                  <br />
+                  Deutschland
                 </p>
               </div>
               <div>
                 <h3 className="font-display text-sm font-bold text-slate-900">
                   Kontakt
                 </h3>
-                <p className="mt-1">E-Mail: [deine-kontakt@email.de]</p>
+                <p className="mt-1">
+                  E-Mail:{' '}
+                  <a
+                    href="mailto:peukert.nils@gmx.de"
+                    className="font-semibold text-orange-600 hover:underline"
+                  >
+                    peukert.nils@gmx.de
+                  </a>
+                </p>
+              </div>
+              <div>
+                <h3 className="font-display text-sm font-bold text-slate-900">
+                  Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV
+                </h3>
+                <p className="mt-1">
+                  Nils Peukert, August-Deinhardt-Weg 3, 99098 Erfurt
+                </p>
               </div>
               <div>
                 <h3 className="font-display text-sm font-bold text-slate-900">
@@ -67,43 +78,50 @@ export function LegalModal({ mode, onClose }: LegalModalProps) {
                   VolleyRadar bündelt öffentlich zugängliche Informationen zu Volleyballturnieren
                   und verlinkt auf die jeweiligen Veranstalter- und Verbandsseiten. Alle Angaben
                   erfolgen ohne Gewähr; maßgeblich sind stets die offiziellen Ausschreibungen der
-                  jeweiligen Vereine bzw. Verbände.
+                  jeweiligen Vereine bzw. Verbände. Für die Inhalte verlinkter externer Seiten sind
+                  ausschließlich deren Betreiber verantwortlich.
                 </p>
               </div>
               <div>
                 <h3 className="font-display text-sm font-bold text-slate-900">
-                  Affiliate-Hinweis (Werbung)
+                  Hinweis zu Werbung & Affiliate-Links
                 </h3>
                 <p className="mt-1">
                   Mit * oder „Werbung / Partnerlink“ gekennzeichnete Links sind Affiliate-Links
                   (z. B. Amazon-Partnerprogramm). Bei einem Kauf über einen solchen Link erhalten
-                  wir ggf. eine kleine Provision – für dich entstehen keine Mehrkosten.
+                  wir ggf. eine kleine Provision – für dich entstehen dadurch keine Mehrkosten.
                 </p>
               </div>
             </>
           ) : (
             <>
-              <div className="rounded-xl border border-amber-200 bg-amber-50 p-3 text-amber-900">
-                <strong>Hinweis:</strong> Vor dem Start von Werbung (z. B. Google AdSense) bitte
-                die Angaben zum Verantwortlichen ausfüllen und bei Bedarf einen DSGVO-Generator
-                ergänzen.
-              </div>
               <div>
                 <h3 className="font-display text-sm font-bold text-slate-900">
                   1. Verantwortlicher
                 </h3>
                 <p className="mt-1">
-                  Verantwortlich im Sinne der DSGVO ist der im Impressum genannte Betreiber.
+                  Nils Peukert
+                  <br />
+                  August-Deinhardt-Weg 3, 99098 Erfurt
+                  <br />
+                  E-Mail:{' '}
+                  <a
+                    href="mailto:peukert.nils@gmx.de"
+                    className="font-semibold text-orange-600 hover:underline"
+                  >
+                    peukert.nils@gmx.de
+                  </a>
                 </p>
               </div>
               <div>
                 <h3 className="font-display text-sm font-bold text-slate-900">
-                  2. Hosting & Zugriffsdaten
+                  2. Hosting & Server-Logdaten (Vercel)
                 </h3>
                 <p className="mt-1">
-                  Beim Aufruf dieser Website werden durch den Hosting-Anbieter technisch notwendige
-                  Server-Logdaten (z. B. IP-Adresse, Zeitpunkt, Browsertyp) verarbeitet, um den
-                  sicheren Betrieb zu gewährleisten (Art. 6 Abs. 1 lit. f DSGVO).
+                  Diese Website wird über Vercel Inc. gehostet. Beim Aufruf der Seiten werden
+                  technisch notwendige Zugriffsdaten (z. B. IP-Adresse, Zeitpunkt des Abrufs,
+                  Browsertyp) in Server-Logfiles verarbeitet, um einen sicheren und stabilen
+                  Betrieb zu gewährleisten (Art. 6 Abs. 1 lit. f DSGVO).
                 </p>
               </div>
               <div>
@@ -111,21 +129,22 @@ export function LegalModal({ mode, onClose }: LegalModalProps) {
                   3. Kartenmaterial (OpenStreetMap)
                 </h3>
                 <p className="mt-1">
-                  Zur Darstellung der Turnierorte binden wir Kartenkacheln von OpenStreetMap
-                  (OpenStreetMap Foundation) ein. Dabei wird deine IP-Adresse an die Server von
-                  OpenStreetMap übermittelt.
+                  Zur Darstellung der Turnierstandorte binden wir Kartenkacheln von OpenStreetMap
+                  (OpenStreetMap Foundation) ein. Dabei wird deine IP-Adresse aus technischen
+                  Gründen an die Server von OpenStreetMap übermittelt (Art. 6 Abs. 1 lit. f DSGVO).
                 </p>
               </div>
               <div>
                 <h3 className="font-display text-sm font-bold text-slate-900">
-                  4. Termin-Erinnerungen, Turnier-Alerts & Turnier-Meldungen
+                  4. Termin-Erinnerungen, Turnier-Alerts & Turnier-Meldungen (Supabase)
                 </h3>
                 <p className="mt-1">
                   Wenn du freiwillig deine E-Mail-Adresse für eine Termin-Erinnerung oder einen
-                  regionalen Turnier-Alert einträgst, verwenden wir diese ausschließlich für die
-                  angeforderte Benachrichtigung (Art. 6 Abs. 1 lit. a DSGVO). Du kannst deine
-                  Einwilligung jederzeit per E-Mail widerrufen und die Löschung verlangen. Die
-                  Speicherung erfolgt über Supabase (EU-Serverstandort empfohlen).
+                  regionalen Turnier-Alert einträgst oder ein Turnier meldest, verarbeiten wir
+                  diese Angaben ausschließlich zum jeweiligen Zweck (Art. 6 Abs. 1 lit. a bzw.
+                  lit. b DSGVO). Die Speicherung erfolgt in einer Datenbank bei Supabase
+                  (Serverstandort EU / Frankfurt). Du kannst deine Einwilligung jederzeit formlos
+                  per E-Mail an peukert.nils@gmx.de widerrufen und die Löschung verlangen.
                 </p>
               </div>
               <div>
@@ -134,7 +153,19 @@ export function LegalModal({ mode, onClose }: LegalModalProps) {
                 </h3>
                 <p className="mt-1">
                   Beim Klick auf als Werbung/Affiliate gekennzeichnete Links verlässt du unsere
-                  Website. Es gelten die Datenschutzbestimmungen des jeweiligen Zielanbieters.
+                  Website. Erst auf der Zielseite (z. B. Amazon, Booking.com) gelten die
+                  Datenschutzbestimmungen und Cookie-Hinweise des jeweiligen Anbieters.
+                </p>
+              </div>
+              <div>
+                <h3 className="font-display text-sm font-bold text-slate-900">
+                  6. Deine Rechte nach DSGVO
+                </h3>
+                <p className="mt-1">
+                  Du hast jederzeit das Recht auf Auskunft über deine gespeicherten Daten,
+                  Berichtigung, Löschung, Einschränkung der Verarbeitung sowie das Recht auf
+                  Beschwerde bei einer Datenschutz-Aufsichtsbehörde. Kontaktiere uns dazu einfach
+                  per E-Mail an peukert.nils@gmx.de.
                 </p>
               </div>
             </>

@@ -105,6 +105,6 @@ export const PARTNER_SPONSOR_SLOTS = [
     headline: 'Beach-Camp, Trikot-Shop oder Volleyball-Event bewerben?',
     text: 'Erreiche aktive Freizeit- & Vereinsteams aus Thüringen und Sachsen direkt bei der Turnierplanung. Monatliche Partnerschaften oder Top-Turnier-Highlight ab 19 €.',
     ctaLabel: 'Sponsoring anfragen',
-    ctaUrl: 'mailto:partner@volleyradar.de?subject=Partner-%20%26%20Werbeanfrage%20VolleyRadar',
+    ctaUrl: 'mailto:peukert.nils@gmx.de?subject=Partner-%20%26%20Werbeanfrage%20VolleyRadar',
   },
 ];
