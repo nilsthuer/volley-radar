@@ -1,0 +1,37 @@
+name: Automatischer Turnier-Check (täglich)
+
+on:
+  schedule:
+    # Läuft automatisch jeden Morgen um 07:00 Uhr deutscher Zeit (06:00 UTC)
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  check-tournaments:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Repository auschecken
+        uses: actions/checkout@v4
+
+      - name: Node.js einrichten
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Vereins- & Verbandsseiten automatisch prüfen
+        run: node scripts/check-tournaments.mjs
+
+      - name: Aktualisierte Prüfergebnisse speichern
+        run: |
+          git config user.name "VolleyRadar Bot"
+          git config user.email "bot@volleyradar.de"
+          git add src/data/liveChecks.json
+          if git diff --staged --quiet; then
+            echo "Keine Änderungen gefunden."
+          else
+            git commit -m "chore: automatischer Turnier-Check"
+            git push
+          fi
