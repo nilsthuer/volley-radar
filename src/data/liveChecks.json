@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-07T20:06:04.001Z",
-  "totalTournaments": 45,
-  "uniqueSources": 28,
-  "reachableSources": 22,
-  "changedCount": 0,
+  "checkedAt": "2026-12-08T06:58:28.939Z",
+  "totalTournaments": 66,
+  "uniqueSources": 42,
+  "reachableSources": 38,
+  "changedCount": 5,
   "results": {
     "gera-mix-33-2026": {
       "url": "https://www.tsv1886.de",
@@ -14,7 +14,7 @@
       "spotsHint": null,
       "contentHash": "db47ecbb71bf",
       "pageChanged": false,
-      "checkedAt": "2026-12-07T20:06:04.001Z"
+      "checkedAt": "2026-12-08T06:58:28.939Z"
     },
     "schmalkalden-weihnacht-damen-2026": {
       "url": "https://www.schmalkalder-volleyballverein.de",
@@ -23,9 +23,9 @@
       "foundDates2027": [],
       "detectedStatus": null,
       "spotsHint": null,
-      "contentHash": "864995f71c0c",
-      "pageChanged": false,
-      "checkedAt": "2026-12-07T20:06:04.001Z"
+      "contentHash": "685dfa2c510e",
+      "pageChanged": true,
+      "checkedAt": "2026-12-08T06:58:28.939Z"
     },
     "schmalkalden-weihnacht-herren-2026": {
       "url": "https://www.schmalkalder-volleyballverein.de",
@@ -34,9 +34,9 @@
       "foundDates2027": [],
       "detectedStatus": null,
       "spotsHint": null,
-      "contentHash": "864995f71c0c",
-      "pageChanged": false,
-      "checkedAt": "2026-12-07T20:06:04.001Z"
+      "contentHash": "685dfa2c510e",
+      "pageChanged": true,
+      "checkedAt": "2026-12-08T06:58:28.939Z"
     },
     "schmalkalden-weihnacht-mixed-2026": {
       "url": "https://www.schmalkalder-volleyballverein.de",
@@ -45,9 +45,9 @@
       "foundDates2027": [],
       "detectedStatus": null,
       "spotsHint": null,
-      "contentHash": "864995f71c0c",
-      "pageChanged": false,
-      "checkedAt": "2026-12-07T20:06:04.001Z"
+      "contentHash": "685dfa2c510e",
+      "pageChanged": true,
+      "checkedAt": "2026-12-08T06:58:28.939Z"
     },
     "weimar-allerletzte-2026": {
       "url": "https://www.hsv-weimar.de",
@@ -58,7 +58,7 @@
       "spotsHint": null,
       "contentHash": "81c0b72496ab",
       "pageChanged": false,
-      "checkedAt": "2026-12-07T20:06:04.001Z"
+      "checkedAt": "2026-12-08T06:58:28.939Z"
     },
     "tvv-seniorenmeisterschaft-2027": {
       "url": "https://www.tv-v.de",
@@ -69,7 +69,7 @@
       "spotsHint": null,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-07T20:06:04.001Z"
+      "checkedAt": "2026-12-08T06:58:28.939Z"
     },
     "erfurt-blumenstadt-cup-u14-2027": {
       "url": "https://www.erfurt-volleyball.de",
@@ -80,7 +80,7 @@
       "spotsHint": null,
       "contentHash": "a047f20cb430",
       "pageChanged": false,
-      "checkedAt": "2026-12-07T20:06:04.001Z"
+      "checkedAt": "2026-12-08T06:58:28.939Z"
     },
     "ec-open-koelleda-2027": {
       "url": "https://www.ec-thueringen.de",
@@ -97,7 +97,7 @@
       "spotsHint": null,
       "contentHash": "487d789f09e9",
       "pageChanged": false,
-      "checkedAt": "2026-12-07T20:06:04.001Z"
+      "checkedAt": "2026-12-08T06:58:28.939Z"
     },
     "geraberg-24h-turnier-2027": {
       "url": "https://www.sv08-geraberg.de",
@@ -108,7 +108,7 @@
       "spotsHint": null,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-07T20:06:04.001Z"
+      "checkedAt": "2026-12-08T06:58:28.939Z"
     },
     "sonneberg-poser-mixed-cup-2027": {
       "url": "https://www.volleyball-sonneberg.de",
@@ -119,7 +119,7 @@
       "spotsHint": null,
       "contentHash": "5b0b78fdfc59",
       "pageChanged": false,
-      "checkedAt": "2026-12-07T20:06:04.001Z"
+      "checkedAt": "2026-12-08T06:58:28.939Z"
     },
     "apolda-schloss-cup-mixed-2027": {
       "url": "https://www.vc-schloss-apolda.de",
@@ -136,7 +136,7 @@
       "spotsHint": null,
       "contentHash": "a9b379283d73",
       "pageChanged": false,
-      "checkedAt": "2026-12-07T20:06:04.001Z"
+      "checkedAt": "2026-12-08T06:58:28.939Z"
     },
     "gotha-beachopening-sbt-2027": {
       "url": "https://www.tv-v.de",
@@ -147,7 +147,7 @@
       "spotsHint": null,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-07T20:06:04.001Z"
+      "checkedAt": "2026-12-08T06:58:28.939Z"
     },
     "blankenhain-beach-cup-sbt-2027": {
       "url": "https://www.tv-v.de",
@@ -158,7 +158,7 @@
       "spotsHint": null,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-07T20:06:04.001Z"
+      "checkedAt": "2026-12-08T06:58:28.939Z"
     },
     "hildburghausen-wegra-junior-cup-2027": {
       "url": "https://www.vc-hila.de",
@@ -169,7 +169,7 @@
       "spotsHint": null,
       "contentHash": "c47a3243a486",
       "pageChanged": false,
-      "checkedAt": "2026-12-07T20:06:04.001Z"
+      "checkedAt": "2026-12-08T06:58:28.939Z"
     },
     "bad-liebenstein-otto-scharfenberg-2027": {
       "url": "https://www.medizin-bali.de",
@@ -180,7 +180,7 @@
       "spotsHint": null,
       "contentHash": "f7e1315169ba",
       "pageChanged": false,
-      "checkedAt": "2026-12-07T20:06:04.001Z"
+      "checkedAt": "2026-12-08T06:58:28.939Z"
     },
     "jena-hanfriedturnier-2027": {
       "url": "https://www.usvjena.de",
@@ -189,9 +189,9 @@
       "foundDates2027": [],
       "detectedStatus": null,
       "spotsHint": null,
-      "contentHash": "9545d295404a",
-      "pageChanged": false,
-      "checkedAt": "2026-12-07T20:06:04.001Z"
+      "contentHash": "eceb724ba3f2",
+      "pageChanged": true,
+      "checkedAt": "2026-12-08T06:58:28.939Z"
     },
     "neudietendorf-electronic-beach-cup-2027": {
       "url": "https://www.tv-v.de",
@@ -202,7 +202,7 @@
       "spotsHint": null,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-07T20:06:04.001Z"
+      "checkedAt": "2026-12-08T06:58:28.939Z"
     },
     "erfurt-swe-beach-cup-2027": {
       "url": "https://www.tv-v.de",
@@ -213,7 +213,7 @@
       "spotsHint": null,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-07T20:06:04.001Z"
+      "checkedAt": "2026-12-08T06:58:28.939Z"
     },
     "jena-schott-beach-c-cup-2027": {
       "url": "https://www.tv-v.de",
@@ -224,7 +224,7 @@
       "spotsHint": null,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-07T20:06:04.001Z"
+      "checkedAt": "2026-12-08T06:58:28.939Z"
     },
     "soemmerda-alltimebeachers-cup-2027": {
       "url": "https://www.tv-v.de",
@@ -235,7 +235,7 @@
       "spotsHint": null,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-07T20:06:04.001Z"
+      "checkedAt": "2026-12-08T06:58:28.939Z"
     },
     "gera-gvc-beach-c-cup-2027": {
       "url": "https://www.geraer-vc.de",
@@ -246,7 +246,7 @@
       "spotsHint": null,
       "contentHash": "2588158b3cfc",
       "pageChanged": false,
-      "checkedAt": "2026-12-07T20:06:04.001Z"
+      "checkedAt": "2026-12-08T06:58:28.939Z"
     },
     "gera-beach-marktplatz-2027": {
       "url": "https://www.gera-beach.com",
@@ -255,9 +255,9 @@
       "foundDates2027": [],
       "detectedStatus": null,
       "spotsHint": null,
-      "contentHash": "5027d5aae9df",
-      "pageChanged": false,
-      "checkedAt": "2026-12-07T20:06:04.001Z"
+      "contentHash": "c0f0eaf64fc8",
+      "pageChanged": true,
+      "checkedAt": "2026-12-08T06:58:28.939Z"
     },
     "poessneck-senioren-beach-2027": {
       "url": "https://www.sv-poessneck.de",
@@ -268,7 +268,7 @@
       "spotsHint": null,
       "contentHash": "cda64cf74aa8",
       "pageChanged": false,
-      "checkedAt": "2026-12-07T20:06:04.001Z"
+      "checkedAt": "2026-12-08T06:58:28.939Z"
     },
     "gera-koestritzer-beach-cup-2027": {
       "url": "https://www.tv-v.de",
@@ -279,7 +279,7 @@
       "spotsHint": null,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-07T20:06:04.001Z"
+      "checkedAt": "2026-12-08T06:58:28.939Z"
     },
     "suhl-beach-landesmeisterschaft-2027": {
       "url": "https://www.tv-v.de",
@@ -290,7 +290,7 @@
       "spotsHint": null,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-07T20:06:04.001Z"
+      "checkedAt": "2026-12-08T06:58:28.939Z"
     },
     "erfurt-tag-des-volleyballs-2027": {
       "url": "https://www.tv-v.de",
@@ -301,7 +301,7 @@
       "spotsHint": null,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-07T20:06:04.001Z"
+      "checkedAt": "2026-12-08T06:58:28.939Z"
     },
     "hildburghausen-wegra-cup-2027": {
       "url": "https://www.vc-hila.de",
@@ -312,7 +312,7 @@
       "spotsHint": null,
       "contentHash": "c47a3243a486",
       "pageChanged": false,
-      "checkedAt": "2026-12-07T20:06:04.001Z"
+      "checkedAt": "2026-12-08T06:58:28.939Z"
     },
     "altenburg-ran-ans-netz-2027": {
       "url": "https://www.vc-altenburg.de",
@@ -323,7 +323,7 @@
       "spotsHint": null,
       "contentHash": "d69b2177cbb7",
       "pageChanged": false,
-      "checkedAt": "2026-12-07T20:06:04.001Z"
+      "checkedAt": "2026-12-08T06:58:28.939Z"
     },
     "leinefelde-stadtturnier-2027": {
       "url": "https://www.tv-v.de",
@@ -334,7 +334,7 @@
       "spotsHint": null,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-07T20:06:04.001Z"
+      "checkedAt": "2026-12-08T06:58:28.939Z"
     },
     "arnstadt-nikolausturnier-34-2027": {
       "url": "https://www.tsv-arnstadt-volleyball.de",
@@ -345,7 +345,7 @@
       "spotsHint": null,
       "contentHash": "f45101714045",
       "pageChanged": false,
-      "checkedAt": "2026-12-07T20:06:04.001Z"
+      "checkedAt": "2026-12-08T06:58:28.939Z"
     },
     "leipzig-winter-beach-cup-2027": {
       "url": "https://www.nordstern-leipzig.de",
@@ -356,7 +356,7 @@
       "spotsHint": null,
       "contentHash": "ab109410bf70",
       "pageChanged": false,
-      "checkedAt": "2026-12-07T20:06:04.001Z"
+      "checkedAt": "2026-12-08T06:58:28.939Z"
     },
     "leipzig-htwk-semester-mixed-2027": {
       "url": "https://www.htwk-leipzig.de",
@@ -367,7 +367,7 @@
       "spotsHint": null,
       "contentHash": "959b4637971e",
       "pageChanged": false,
-      "checkedAt": "2026-12-07T20:06:04.001Z"
+      "checkedAt": "2026-12-08T06:58:28.939Z"
     },
     "zwickau-lichtenstein-jugend-hobbymix-2027": {
       "url": "https://www.jupfa-zwickau.de",
@@ -378,29 +378,29 @@
       "spotsHint": null,
       "contentHash": "a1b6e1310b6b",
       "pageChanged": false,
-      "checkedAt": "2026-12-07T20:06:04.001Z"
+      "checkedAt": "2026-12-08T06:58:28.939Z"
     },
     "chemnitz-himmelblauer-wanderpokal-2027": {
-      "url": "https://www.ssvb.org/cms/turniere/turnierausschreibungen.html",
-      "reachable": false,
-      "httpStatus": 404,
+      "url": "https://www.ssvb.org",
+      "reachable": true,
+      "httpStatus": 200,
       "foundDates2027": [],
       "detectedStatus": null,
       "spotsHint": null,
-      "contentHash": null,
+      "contentHash": "0894ea7650cb",
       "pageChanged": false,
-      "checkedAt": "2026-12-07T20:06:04.001Z"
+      "checkedAt": "2026-12-08T06:58:28.939Z"
     },
     "ssvb-jugend-sachsenmeisterschaft-2027": {
-      "url": "https://www.ssvb.org/cms/home/jugend/sachsenmeisterschaften.html",
-      "reachable": false,
-      "httpStatus": 404,
+      "url": "https://www.ssvb.org",
+      "reachable": true,
+      "httpStatus": 200,
       "foundDates2027": [],
       "detectedStatus": null,
       "spotsHint": null,
-      "contentHash": null,
+      "contentHash": "0894ea7650cb",
       "pageChanged": false,
-      "checkedAt": "2026-12-07T20:06:04.001Z"
+      "checkedAt": "2026-12-08T06:58:28.939Z"
     },
     "zwickau-muldestaedter-turnier-2027": {
       "url": "https://www.gsv-zwickau.de",
@@ -411,7 +411,7 @@
       "spotsHint": null,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-07T20:06:04.001Z"
+      "checkedAt": "2026-12-08T06:58:28.939Z"
     },
     "leipzig-beachl-hobby-serie-2027": {
       "url": "https://www.beachl.de",
@@ -422,18 +422,18 @@
       "spotsHint": null,
       "contentHash": "c2c7567be3b6",
       "pageChanged": false,
-      "checkedAt": "2026-12-07T20:06:04.001Z"
+      "checkedAt": "2026-12-08T06:58:28.939Z"
     },
     "leipzig-beachl-ssvb-b-cup-2027": {
-      "url": "https://www.ssvb.org/cms/turniere/alle-turniere-in-sachsen.html",
-      "reachable": false,
-      "httpStatus": 404,
+      "url": "https://www.ssvb.org",
+      "reachable": true,
+      "httpStatus": 200,
       "foundDates2027": [],
       "detectedStatus": null,
       "spotsHint": null,
-      "contentHash": null,
+      "contentHash": "0894ea7650cb",
       "pageChanged": false,
-      "checkedAt": "2026-12-07T20:06:04.001Z"
+      "checkedAt": "2026-12-08T06:58:28.939Z"
     },
     "leipzig-lipsiade-jugend-beach-2027": {
       "url": "https://www.beachl.de",
@@ -444,51 +444,51 @@
       "spotsHint": null,
       "contentHash": "c2c7567be3b6",
       "pageChanged": false,
-      "checkedAt": "2026-12-07T20:06:04.001Z"
+      "checkedAt": "2026-12-08T06:58:28.939Z"
     },
     "dresden-dssv-cup-beach-2027": {
       "url": "https://www.dresdnerssv-beach.de",
-      "reachable": true,
-      "httpStatus": 200,
+      "reachable": false,
+      "httpStatus": 0,
       "foundDates2027": [],
       "detectedStatus": null,
       "spotsHint": null,
-      "contentHash": "b514ec455096",
+      "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-07T20:06:04.001Z"
+      "checkedAt": "2026-12-08T06:58:28.939Z"
     },
     "dresden-firmen-mixed-beach-cup-2027": {
       "url": "https://www.dresdnerssv-beach.de",
+      "reachable": false,
+      "httpStatus": 0,
+      "foundDates2027": [],
+      "detectedStatus": null,
+      "spotsHint": null,
+      "contentHash": null,
+      "pageChanged": false,
+      "checkedAt": "2026-12-08T06:58:28.939Z"
+    },
+    "chemnitz-wildcup-beach-2027": {
+      "url": "https://www.ssvb.org",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
       "detectedStatus": null,
       "spotsHint": null,
-      "contentHash": "b514ec455096",
+      "contentHash": "0894ea7650cb",
       "pageChanged": false,
-      "checkedAt": "2026-12-07T20:06:04.001Z"
-    },
-    "chemnitz-wildcup-beach-2027": {
-      "url": "https://www.ssvb.org/cms/turniere/alle-turniere-in-sachsen.html",
-      "reachable": false,
-      "httpStatus": 404,
-      "foundDates2027": [],
-      "detectedStatus": null,
-      "spotsHint": null,
-      "contentHash": null,
-      "pageChanged": false,
-      "checkedAt": "2026-12-07T20:06:04.001Z"
+      "checkedAt": "2026-12-08T06:58:28.939Z"
     },
     "dresden-sachsenmeisterschaft-beach-2027": {
-      "url": "https://www.ssvb.org/cms/turniere/alle-turniere-in-sachsen.html",
-      "reachable": false,
-      "httpStatus": 404,
+      "url": "https://www.ssvb.org",
+      "reachable": true,
+      "httpStatus": 200,
       "foundDates2027": [],
       "detectedStatus": null,
       "spotsHint": null,
-      "contentHash": null,
+      "contentHash": "0894ea7650cb",
       "pageChanged": false,
-      "checkedAt": "2026-12-07T20:06:04.001Z"
+      "checkedAt": "2026-12-08T06:58:28.939Z"
     },
     "chemnitz-sunny-volley-cup-2027": {
       "url": "https://www.volleyballfreak.de",
@@ -505,7 +505,7 @@
       "spotsHint": null,
       "contentHash": "f661d2cfe3a0",
       "pageChanged": false,
-      "checkedAt": "2026-12-07T20:06:04.001Z"
+      "checkedAt": "2026-12-08T06:58:28.939Z"
     },
     "dresden-cvjm-mitternachtsturnier-2027": {
       "url": "https://www.cvjm-sachsen.de",
@@ -516,7 +516,246 @@
       "spotsHint": null,
       "contentHash": "40480b748099",
       "pageChanged": false,
-      "checkedAt": "2026-12-07T20:06:04.001Z"
+      "checkedAt": "2026-12-08T06:58:28.939Z"
+    },
+    "borna-weihnachts-mixed-2026": {
+      "url": "https://www.einheit-borna.de",
+      "reachable": true,
+      "httpStatus": 200,
+      "foundDates2027": [],
+      "detectedStatus": null,
+      "spotsHint": null,
+      "contentHash": "296bc23eb697",
+      "pageChanged": false,
+      "checkedAt": "2026-12-08T06:58:28.939Z"
+    },
+    "annaberg-ehemaligen-weihnacht-2026": {
+      "url": "https://www.landkreis-gymnasium.de",
+      "reachable": true,
+      "httpStatus": 200,
+      "foundDates2027": [],
+      "detectedStatus": null,
+      "spotsHint": null,
+      "contentHash": "a2a36916a253",
+      "pageChanged": false,
+      "checkedAt": "2026-12-08T06:58:28.939Z"
+    },
+    "sebnitz-neujahrsturnier-2027": {
+      "url": "https://www.ssvb.org",
+      "reachable": true,
+      "httpStatus": 200,
+      "foundDates2027": [],
+      "detectedStatus": null,
+      "spotsHint": null,
+      "contentHash": "0894ea7650cb",
+      "pageChanged": false,
+      "checkedAt": "2026-12-08T06:58:28.939Z"
+    },
+    "aue-breitenbrunn-evjuau-2027": {
+      "url": "https://www.kirche-aue.de",
+      "reachable": true,
+      "httpStatus": 200,
+      "foundDates2027": [],
+      "detectedStatus": null,
+      "spotsHint": null,
+      "contentHash": "2bd839c693f3",
+      "pageChanged": false,
+      "checkedAt": "2026-12-08T06:58:28.939Z"
+    },
+    "chemnitz-ssv-hobby-mixed-2027": {
+      "url": "https://www.ssv-chemnitz.de",
+      "reachable": true,
+      "httpStatus": 200,
+      "foundDates2027": [],
+      "detectedStatus": null,
+      "spotsHint": null,
+      "contentHash": "1fa1bd44c3d1",
+      "pageChanged": false,
+      "checkedAt": "2026-12-08T06:58:28.939Z"
+    },
+    "leipzig-hobbyliga-pokalfinale-2027": {
+      "url": "https://www.sveutritzsch.de",
+      "reachable": true,
+      "httpStatus": 200,
+      "foundDates2027": [],
+      "detectedStatus": null,
+      "spotsHint": null,
+      "contentHash": "c090d22df569",
+      "pageChanged": false,
+      "checkedAt": "2026-12-08T06:58:28.939Z"
+    },
+    "freiberg-swg-volleyballturnier-2027": {
+      "url": "https://www.wohnungsgesellschaft.de",
+      "reachable": true,
+      "httpStatus": 200,
+      "foundDates2027": [
+        "01.02.2027"
+      ],
+      "detectedStatus": null,
+      "spotsHint": null,
+      "contentHash": "aa5243174afd",
+      "pageChanged": false,
+      "checkedAt": "2026-12-08T06:58:28.939Z"
+    },
+    "markkleeberg-volkssport-turnier-2027": {
+      "url": "https://www.sveutritzsch.de",
+      "reachable": true,
+      "httpStatus": 200,
+      "foundDates2027": [],
+      "detectedStatus": null,
+      "spotsHint": null,
+      "contentHash": "c090d22df569",
+      "pageChanged": false,
+      "checkedAt": "2026-12-08T06:58:28.939Z"
+    },
+    "radebeul-opi-rainer-cup-2027": {
+      "url": "https://www.shatterhands.de",
+      "reachable": true,
+      "httpStatus": 200,
+      "foundDates2027": [],
+      "detectedStatus": null,
+      "spotsHint": null,
+      "contentHash": "e07c7dfb575f",
+      "pageChanged": false,
+      "checkedAt": "2026-12-08T06:58:28.939Z"
+    },
+    "dresden-wsv-fettbemmchen-2027": {
+      "url": "https://www.wsv-gorbitz.de",
+      "reachable": true,
+      "httpStatus": 200,
+      "foundDates2027": [],
+      "detectedStatus": null,
+      "spotsHint": null,
+      "contentHash": "f34ef2621def",
+      "pageChanged": false,
+      "checkedAt": "2026-12-08T06:58:28.939Z"
+    },
+    "chemnitz-seniorensportspiele-2027": {
+      "url": "https://www.usg-chemnitz.org",
+      "reachable": true,
+      "httpStatus": 200,
+      "foundDates2027": [],
+      "detectedStatus": null,
+      "spotsHint": null,
+      "contentHash": "cbdcd7e2ecf1",
+      "pageChanged": false,
+      "checkedAt": "2026-12-08T06:58:28.939Z"
+    },
+    "freiberg-unisport-lessingwiese-2027": {
+      "url": "https://www.tu-freiberg.de",
+      "reachable": true,
+      "httpStatus": 200,
+      "foundDates2027": [],
+      "detectedStatus": null,
+      "spotsHint": null,
+      "contentHash": "7f89efe61e9d",
+      "pageChanged": false,
+      "checkedAt": "2026-12-08T06:58:28.939Z"
+    },
+    "zittau-hszg-open-air-2027": {
+      "url": "https://www.hszg.de",
+      "reachable": true,
+      "httpStatus": 200,
+      "foundDates2027": [
+        "14.01.2027",
+        "12.01.2027",
+        "13.01.2027",
+        "15.01.2027",
+        "19.01.2027"
+      ],
+      "detectedStatus": null,
+      "spotsHint": null,
+      "contentHash": "a278b38d2913",
+      "pageChanged": false,
+      "checkedAt": "2026-12-08T06:58:28.939Z"
+    },
+    "coswig-koetitzer-beach-cup-2027": {
+      "url": "https://www.kreissportbund-meissen.de",
+      "reachable": true,
+      "httpStatus": 200,
+      "foundDates2027": [],
+      "detectedStatus": null,
+      "spotsHint": null,
+      "contentHash": "66ef1e96e669",
+      "pageChanged": false,
+      "checkedAt": "2026-12-08T06:58:28.939Z"
+    },
+    "limbach-lo-volleys-flamingo-cup-2027": {
+      "url": "https://www.lo-volleys.de",
+      "reachable": true,
+      "httpStatus": 200,
+      "foundDates2027": [],
+      "detectedStatus": null,
+      "spotsHint": null,
+      "contentHash": "3131605b9ab9",
+      "pageChanged": false,
+      "checkedAt": "2026-12-08T06:58:28.939Z"
+    },
+    "dresden-langebrueck-beach-c-cup-2027": {
+      "url": "https://www.ssvb.org",
+      "reachable": true,
+      "httpStatus": 200,
+      "foundDates2027": [],
+      "detectedStatus": null,
+      "spotsHint": null,
+      "contentHash": "0894ea7650cb",
+      "pageChanged": false,
+      "checkedAt": "2026-12-08T06:58:28.939Z"
+    },
+    "bautzen-volleyballnacht-2027": {
+      "url": "https://www.msvbautzen04.de",
+      "reachable": true,
+      "httpStatus": 200,
+      "foundDates2027": [],
+      "detectedStatus": null,
+      "spotsHint": null,
+      "contentHash": "198409cae474",
+      "pageChanged": false,
+      "checkedAt": "2026-12-08T06:58:28.939Z"
+    },
+    "dresden-dsv-herbst-volleycup-2027": {
+      "url": "https://www.dsv1953ev.de",
+      "reachable": true,
+      "httpStatus": 200,
+      "foundDates2027": [],
+      "detectedStatus": null,
+      "spotsHint": null,
+      "contentHash": "717e69ebe456",
+      "pageChanged": false,
+      "checkedAt": "2026-12-08T06:58:28.939Z"
+    },
+    "plauen-nikolausturnier-2027": {
+      "url": "https://www.vc-treuen.de",
+      "reachable": true,
+      "httpStatus": 200,
+      "foundDates2027": [],
+      "detectedStatus": null,
+      "spotsHint": null,
+      "contentHash": "d9fc796bfdaa",
+      "pageChanged": false,
+      "checkedAt": "2026-12-08T06:58:28.939Z"
+    },
+    "nordhausen-suedharzer-juniors-beach-2027": {
+      "url": "https://www.tv-v.de",
+      "reachable": false,
+      "httpStatus": 403,
+      "foundDates2027": [],
+      "detectedStatus": null,
+      "spotsHint": null,
+      "contentHash": null,
+      "pageChanged": false,
+      "checkedAt": "2026-12-08T06:58:28.939Z"
+    },
+    "ilmenau-tu-beach-hochschulsport-2027": {
+      "url": "https://www.tv-v.de",
+      "reachable": false,
+      "httpStatus": 403,
+      "foundDates2027": [],
+      "detectedStatus": null,
+      "spotsHint": null,
+      "contentHash": null,
+      "pageChanged": false,
+      "checkedAt": "2026-12-08T06:58:28.939Z"
     }
   }
 }
