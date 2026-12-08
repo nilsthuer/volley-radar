@@ -33,15 +33,18 @@ import { isSupabaseConfigured } from './lib/supabase';
 import {
   addRegionalAlert,
   addTournamentReminder,
+  approvePendingSubmission,
   type DateOverride,
   deleteLocalSubmittedTournament,
   deleteRegionalAlert,
   deleteReminder,
   loadAlerts,
   loadDateOverrides,
+  loadPendingSubmissions,
   loadReminders,
   loadSubmittedTournaments,
   markRemindersNotified,
+  rejectPendingSubmission,
   saveDateOverride,
   submitTournament,
 } from './services/dataService';
@@ -76,6 +79,9 @@ type ViewMode = 'split' | 'list' | 'map';
 
 export function App() {
   const [userTournaments, setUserTournaments] = useState<Tournament[]>([]);
+  const [pendingSubmissions, setPendingSubmissions] = useState<Tournament[]>(() =>
+    loadPendingSubmissions()
+  );
   const [dateOverrides, setDateOverrides] = useState<
     Record<string, DateOverride>
   >(() => loadDateOverrides());
@@ -252,9 +258,13 @@ export function App() {
   const activeRegionLabel =
     filters.state === 'all' ? 'Deutschland' : filters.state;
 
-  const handleAddTournament = async (t: Tournament) => {
-    setUserTournaments((prev) => [t, ...prev]);
-    await submitTournament(t);
+  const handleAddTournament = async (t: Tournament, autoApproved: boolean) => {
+    if (autoApproved) {
+      setUserTournaments((prev) => [t, ...prev]);
+    } else {
+      setPendingSubmissions((prev) => [t, ...prev]);
+    }
+    await submitTournament(t, autoApproved);
   };
 
   const handleSubscribeReminder = async (
@@ -674,7 +684,7 @@ export function App() {
       <SubmitTournamentModal
         open={submitOpen}
         onClose={() => setSubmitOpen(false)}
-        onAddTournament={(t) => void handleAddTournament(t)}
+        onAddTournament={handleAddTournament}
       />
 
       <AlertModal
@@ -689,6 +699,7 @@ export function App() {
         open={adminOpen}
         tournaments={allTournaments}
         userTournaments={userTournaments}
+        pendingSubmissions={pendingSubmissions}
         reminders={reminders}
         alerts={alerts}
         liveChecks={liveChecks}
@@ -708,6 +719,16 @@ export function App() {
         onDeleteReminder={(id) => setReminders(deleteReminder(id))}
         onDeleteUserTournament={(id) =>
           setUserTournaments(deleteLocalSubmittedTournament(id))
+        }
+        onApprovePending={(id) => {
+          const res = approvePendingSubmission(id);
+          setPendingSubmissions(res.pending);
+          if (res.approvedItem) {
+            setUserTournaments((prev) => [res.approvedItem!, ...prev]);
+          }
+        }}
+        onRejectPending={(id) =>
+          setPendingSubmissions(rejectPendingSubmission(id))
         }
       />
 

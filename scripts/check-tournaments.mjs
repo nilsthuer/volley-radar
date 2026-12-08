@@ -145,8 +145,45 @@ async function fetchUrlSafe(url) {
   }
 }
 
+async function fetchSupabaseSubmittedTargets() {
+  const supabaseUrl = process.env.VITE_SUPABASE_URL;
+  const supabaseKey = process.env.VITE_SUPABASE_ANON_KEY;
+  if (!supabaseUrl || !supabaseKey) return [];
+
+  try {
+    const res = await fetch(
+      `${supabaseUrl}/rest/v1/tournaments?approved=eq.true&select=id,title,registration_url,date_confirmed`,
+      {
+        headers: {
+          apikey: supabaseKey,
+          Authorization: `Bearer ${supabaseKey}`,
+        },
+      }
+    );
+    if (!res.ok) return [];
+    const rows = await res.json();
+    if (!Array.isArray(rows)) return [];
+    return rows
+      .filter((r) => r.id && r.registration_url)
+      .map((r) => ({
+        id: String(r.id),
+        title: String(r.title || r.id),
+        url: String(r.registration_url),
+        dateConfirmed: Boolean(r.date_confirmed),
+      }));
+  } catch {
+    return [];
+  }
+}
+
 async function main() {
-  const targets = extractTournamentTargets();
+  const localTargets = extractTournamentTargets();
+  const cloudTargets = await fetchSupabaseSubmittedTargets();
+  const seenIds = new Set(localTargets.map((t) => t.id));
+  const targets = [
+    ...localTargets,
+    ...cloudTargets.filter((t) => !seenIds.has(t.id)),
+  ];
 
   let previous = { checkedAt: null, results: {} };
   if (fs.existsSync(OUTPUT_FILE)) {

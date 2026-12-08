@@ -7,10 +7,71 @@ import type {
 
 const KEYS = {
   userTournaments: 'volleyradar_user_tournaments_v2',
+  pendingTournaments: 'volleyradar_pending_tournaments_v1',
   dateOverrides: 'volleyradar_date_overrides_v1',
   reminders: 'volleyradar_reminders_v1',
   alerts: 'volleyradar_alerts_v2',
 };
+
+export interface VerifyTournamentResult {
+  ok: boolean;
+  reachable: boolean;
+  httpStatus: number;
+  score: number;
+  autoApproved: boolean;
+  reasons: string[];
+  warnings: string[];
+  extracted: {
+    pageTitle: string | null;
+    foundDates: string[];
+    detectedSurface: Tournament['surface'] | null;
+    detectedCategory: Tournament['category'] | null;
+    detectedFeeEuro: number | null;
+    contactEmail: string | null;
+    detectedStatus: 'open' | 'few_spots' | 'waitlist' | 'full' | null;
+  };
+}
+
+export async function verifyTournamentUrl(payload: {
+  url: string;
+  title?: string;
+  organizer?: string;
+  city?: string;
+  date?: string;
+}): Promise<VerifyTournamentResult> {
+  try {
+    const res = await fetch('/api/verify-tournament', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload),
+    });
+    if (!res.ok) {
+      throw new Error(`HTTP ${res.status}`);
+    }
+    return (await res.json()) as VerifyTournamentResult;
+  } catch {
+    return {
+      ok: false,
+      reachable: false,
+      httpStatus: 0,
+      score: 0,
+      autoApproved: false,
+      reasons: [],
+      warnings: [
+        'Automatischer Prüf-Service aktuell nicht erreichbar (im lokalen Dev-Modus ohne Vercel-API) – Turnier wird zur manuellen Freigabe vorgemerkt.',
+      ],
+      extracted: {
+        pageTitle: null,
+        foundDates: [],
+        detectedSurface: null,
+        detectedCategory: null,
+        detectedFeeEuro: null,
+        contactEmail: null,
+        detectedStatus: null,
+      },
+    };
+  }
+}
 
 export interface DateOverride {
   date: string;
@@ -101,12 +162,24 @@ export async function loadSubmittedTournaments(): Promise<Tournament[]> {
   return readJson<Tournament[]>(KEYS.userTournaments, []);
 }
 
-export async function submitTournament(tournament: Tournament): Promise<{
+export function loadPendingSubmissions(): Tournament[] {
+  return readJson<Tournament[]>(KEYS.pendingTournaments, []);
+}
+
+export async function submitTournament(
+  tournament: Tournament,
+  approved = true
+): Promise<{
   savedToCloud: boolean;
+  approved: boolean;
 }> {
-  // Always keep a local copy for instant UX
-  const current = readJson<Tournament[]>(KEYS.userTournaments, []);
-  writeJson(KEYS.userTournaments, [tournament, ...current]);
+  if (approved) {
+    const current = readJson<Tournament[]>(KEYS.userTournaments, []);
+    writeJson(KEYS.userTournaments, [tournament, ...current]);
+  } else {
+    const pending = readJson<Tournament[]>(KEYS.pendingTournaments, []);
+    writeJson(KEYS.pendingTournaments, [tournament, ...pending]);
+  }
 
   if (isSupabaseConfigured && supabase) {
     const { error } = await supabase.from('tournaments').insert({
@@ -148,12 +221,35 @@ export async function submitTournament(tournament: Tournament): Promise<{
       referee_rule: tournament.refereeRule,
       catering: tournament.catering,
       featured: Boolean(tournament.featured),
-      approved: true,
+      approved,
     });
-    return { savedToCloud: !error };
+    return { savedToCloud: !error, approved };
   }
 
-  return { savedToCloud: false };
+  return { savedToCloud: false, approved };
+}
+
+export function approvePendingSubmission(id: string): {
+  pending: Tournament[];
+  approvedItem: Tournament | null;
+} {
+  const pending = readJson<Tournament[]>(KEYS.pendingTournaments, []);
+  const found = pending.find((t) => t.id === id) ?? null;
+  const nextPending = pending.filter((t) => t.id !== id);
+  writeJson(KEYS.pendingTournaments, nextPending);
+  if (found) {
+    const current = readJson<Tournament[]>(KEYS.userTournaments, []);
+    writeJson(KEYS.userTournaments, [found, ...current]);
+  }
+  return { pending: nextPending, approvedItem: found };
+}
+
+export function rejectPendingSubmission(id: string): Tournament[] {
+  const nextPending = readJson<Tournament[]>(KEYS.pendingTournaments, []).filter(
+    (t) => t.id !== id
+  );
+  writeJson(KEYS.pendingTournaments, nextPending);
+  return nextPending;
 }
 
 export function deleteLocalSubmittedTournament(id: string): Tournament[] {
