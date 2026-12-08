@@ -1,0 +1,16 @@
+{
+  "name": "VolleyRadar – Volleyballturniere in Deutschland",
+  "short_name": "VolleyRadar",
+  "description": "Alle Freizeit-, Mixed-, Hallen-, Rasen- und Beachvolleyball-Turniere in allen 16 Bundesländern mit Karte, Umkreissuche und täglicher Aktualitätsprüfung.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8F7F4",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
