@@ -33,8 +33,10 @@ function extractTournamentTargets() {
   const items = [];
 
   for (const file of files) {
-    const tsContent = fs.readFileSync(path.join(TOURNAMENTS_DIR, file), 'utf8');
-    const blocks = tsContent.split(/\n  \{\n    id: '/).slice(1);
+    const tsContent = fs
+      .readFileSync(path.join(TOURNAMENTS_DIR, file), 'utf8')
+      .replace(/\r\n/g, '\n');
+    const blocks = tsContent.split(/\n\s*\{\n\s*id:\s*'/).slice(1);
 
     for (const block of blocks) {
       const idMatch = block.match(/^([^']+)'/);

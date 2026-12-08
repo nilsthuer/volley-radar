@@ -162,6 +162,15 @@ export const GERMANY_CITIES: CityLocation[] = [
   { name: 'Paderborn', zip: '33098', lat: 51.7189, lng: 8.7575, state: 'Nordrhein-Westfalen' },
   { name: 'Borken', zip: '46325', lat: 51.8437, lng: 6.8586, state: 'Nordrhein-Westfalen' },
   { name: 'Burbach', zip: '57299', lat: 50.7444, lng: 8.0869, state: 'Nordrhein-Westfalen' },
+  { name: 'Halle (Westf.)', zip: '33790', lat: 52.0608, lng: 8.3602, state: 'Nordrhein-Westfalen' },
+  { name: 'Moers', zip: '47441', lat: 51.4516, lng: 6.6408, state: 'Nordrhein-Westfalen' },
+  { name: 'Detmold', zip: '32756', lat: 51.9385, lng: 8.8732, state: 'Nordrhein-Westfalen' },
+  { name: 'Minden', zip: '32423', lat: 52.2881, lng: 8.9168, state: 'Nordrhein-Westfalen' },
+  { name: 'Düren', zip: '52349', lat: 50.8021, lng: 6.4825, state: 'Nordrhein-Westfalen' },
+  { name: 'Wuppertal', zip: '42103', lat: 51.2562, lng: 7.1508, state: 'Nordrhein-Westfalen' },
+  { name: 'Siegen', zip: '57072', lat: 50.8748, lng: 8.0243, state: 'Nordrhein-Westfalen' },
+  { name: 'Krefeld', zip: '47798', lat: 51.3388, lng: 6.5853, state: 'Nordrhein-Westfalen' },
+  { name: 'Oberhausen', zip: '46045', lat: 51.4963, lng: 6.8638, state: 'Nordrhein-Westfalen' },
 
   // Hessen
   { name: 'Frankfurt am Main', zip: '60311', lat: 50.1109, lng: 8.6821, state: 'Hessen' },
@@ -202,6 +211,15 @@ export const GERMANY_CITIES: CityLocation[] = [
   { name: 'Bamberg', zip: '96047', lat: 49.8988, lng: 10.9028, state: 'Bayern' },
   { name: 'Ingolstadt', zip: '85049', lat: 48.7665, lng: 11.4258, state: 'Bayern' },
   { name: 'Mömlingen', zip: '63853', lat: 49.8586, lng: 9.0836, state: 'Bayern' },
+  { name: 'Kempten (Allgäu)', zip: '87435', lat: 47.7267, lng: 10.3169, state: 'Bayern' },
+  { name: 'Krumbach (Schwaben)', zip: '86381', lat: 48.2435, lng: 10.3638, state: 'Bayern' },
+  { name: 'Schweinfurt', zip: '97421', lat: 50.0492, lng: 10.2194, state: 'Bayern' },
+  { name: 'Ebersberg', zip: '85560', lat: 48.0785, lng: 11.9708, state: 'Bayern' },
+  { name: 'Fürth', zip: '90762', lat: 49.4771, lng: 10.9887, state: 'Bayern' },
+  { name: 'Rosenheim', zip: '83022', lat: 47.8561, lng: 12.1289, state: 'Bayern' },
+  { name: 'Passau', zip: '94032', lat: 48.5667, lng: 13.4319, state: 'Bayern' },
+  { name: 'Bayreuth', zip: '95444', lat: 49.9456, lng: 11.5713, state: 'Bayern' },
+  { name: 'Unterschleißheim / Lohhof', zip: '85716', lat: 48.2782, lng: 11.5752, state: 'Bayern' },
 
   // Baden-Württemberg
   { name: 'Stuttgart', zip: '70173', lat: 48.7758, lng: 9.1829, state: 'Baden-Württemberg' },
@@ -216,6 +234,14 @@ export const GERMANY_CITIES: CityLocation[] = [
   { name: 'Tübingen', zip: '72070', lat: 48.5216, lng: 9.0576, state: 'Baden-Württemberg' },
   { name: 'Konstanz', zip: '78462', lat: 47.6779, lng: 9.1732, state: 'Baden-Württemberg' },
   { name: 'Friedrichshafen', zip: '88045', lat: 47.6542, lng: 9.4815, state: 'Baden-Württemberg' },
+  { name: 'Schwäbisch Gmünd', zip: '73525', lat: 48.7995, lng: 9.7982, state: 'Baden-Württemberg' },
+  { name: 'Schwäbisch Hall', zip: '74523', lat: 49.1124, lng: 9.7376, state: 'Baden-Württemberg' },
+  { name: 'Rottenburg am Neckar', zip: '72108', lat: 48.4775, lng: 8.9345, state: 'Baden-Württemberg' },
+  { name: 'Ravensburg', zip: '88212', lat: 47.7811, lng: 9.6106, state: 'Baden-Württemberg' },
+  { name: 'Biberach an der Riß', zip: '88400', lat: 48.0981, lng: 9.7885, state: 'Baden-Württemberg' },
+  { name: 'Neuffen', zip: '72639', lat: 48.5542, lng: 9.3765, state: 'Baden-Württemberg' },
+  { name: 'Offenburg', zip: '77652', lat: 48.4735, lng: 7.9448, state: 'Baden-Württemberg' },
+  { name: 'Aalen', zip: '73430', lat: 48.8378, lng: 10.0933, state: 'Baden-Württemberg' },
 ];
 
 // Alias for backwards compatibility
