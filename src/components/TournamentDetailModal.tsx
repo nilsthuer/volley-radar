@@ -2,7 +2,9 @@ import {
   BadgeCheck,
   Bell,
   Calendar,
+  Check,
   CheckCircle2,
+  ClipboardCheck,
   Clock,
   Coffee,
   Euro,
@@ -11,16 +13,16 @@ import {
   Info,
   Mail,
   MapPin,
+  RotateCcw,
   ShieldCheck,
-  ShoppingBag,
   Sparkles,
   Users,
   X,
 } from 'lucide-react';
-import { type FormEvent, useState } from 'react';
+import { type FormEvent, useEffect, useState } from 'react';
 import {
   getHotelAffiliateUrl,
-  getProductsForSurface,
+  getPackingChecklistForTournament,
 } from '../config/monetization';
 import type { Tournament, TournamentReminder } from '../types/tournament';
 import {
@@ -56,6 +58,17 @@ export function TournamentDetailModal({
   const [reminderState, setReminderState] = useState<
     'idle' | 'saving' | 'saved' | 'duplicate'
   >('idle');
+  const [checkedItems, setCheckedItems] = useState<Record<string, boolean>>({});
+
+  useEffect(() => {
+    if (!tournament) return;
+    try {
+      const raw = localStorage.getItem(`volleyradar_packlist_${tournament.id}`);
+      setCheckedItems(raw ? (JSON.parse(raw) as Record<string, boolean>) : {});
+    } catch {
+      setCheckedItems({});
+    }
+  }, [tournament]);
 
   if (!tournament) return null;
 
@@ -67,7 +80,40 @@ export function TournamentDetailModal({
   const isMultiDay = Boolean(
     tournament.endDate && tournament.endDate !== tournament.date
   );
-  const products = getProductsForSurface(tournament.surface);
+  const checklist = getPackingChecklistForTournament(
+    tournament.surface,
+    tournament.licenseRequired,
+    isMultiDay
+  );
+  const checkedCount = checklist.filter((item) => checkedItems[item.id]).length;
+  const progressPercent =
+    checklist.length > 0
+      ? Math.round((checkedCount / checklist.length) * 100)
+      : 0;
+
+  const toggleChecklistItem = (itemId: string) => {
+    setCheckedItems((prev) => {
+      const next = { ...prev, [itemId]: !prev[itemId] };
+      try {
+        localStorage.setItem(
+          `volleyradar_packlist_${tournament.id}`,
+          JSON.stringify(next)
+        );
+      } catch {
+        // ignore storage quota errors
+      }
+      return next;
+    });
+  };
+
+  const resetChecklist = () => {
+    setCheckedItems({});
+    try {
+      localStorage.removeItem(`volleyradar_packlist_${tournament.id}`);
+    } catch {
+      // ignore storage errors
+    }
+  };
   const tournamentReminders = reminders.filter(
     (r) => r.tournamentId === tournament.id
   );
@@ -392,61 +438,145 @@ export function TournamentDetailModal({
             </div>
           </div>
 
-          {/* Real Affiliate Equipment & Hotel Section */}
-          <div className="rounded-2xl border border-dashed border-slate-300 bg-slate-50/60 p-4">
-            <div className="mb-3 flex items-center justify-between">
-              <span className="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-slate-600">
-                <ShoppingBag className="h-3.5 w-3.5 text-teal-600" />
-                Passende Ausrüstung zum Turnier
-              </span>
-              <span className="rounded bg-slate-200/80 px-1.5 py-0.5 text-[10px] font-semibold text-slate-600">
-                Werbung / Affiliate-Links *
-              </span>
+          {/* Interactive Tournament Packing Checklist + Amazon Partner Links */}
+          <div className="rounded-2xl border border-teal-200/80 bg-gradient-to-b from-teal-50/50 to-white p-4 sm:p-5">
+            <div className="flex flex-wrap items-start justify-between gap-2">
+              <div className="flex items-start gap-2.5">
+                <div className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-teal-600 text-white shadow-2xs">
+                  <ClipboardCheck className="h-4 w-4" />
+                </div>
+                <div>
+                  <h3 className="font-display text-sm font-bold text-slate-900">
+                    Turnier-Packliste · {SURFACE_LABELS[tournament.surface]}
+                  </h3>
+                  <p className="text-[11px] text-slate-600">
+                    Hake einfach ab, was schon in deiner Tasche ist – Fehlendes findest du direkt verlinkt.
+                  </p>
+                </div>
+              </div>
+
+              <div className="flex items-center gap-2">
+                <span
+                  className={`rounded-full px-2.5 py-0.5 text-[11px] font-bold ${
+                    checkedCount === checklist.length && checklist.length > 0
+                      ? 'bg-emerald-100 text-emerald-800'
+                      : 'bg-teal-100/80 text-teal-800'
+                  }`}
+                >
+                  {checkedCount}/{checklist.length} gepackt
+                </span>
+                {checkedCount > 0 && (
+                  <button
+                    type="button"
+                    onClick={resetChecklist}
+                    title="Checkliste zurücksetzen"
+                    className="rounded-lg p-1 text-slate-400 transition-colors hover:bg-slate-100 hover:text-slate-700 cursor-pointer"
+                  >
+                    <RotateCcw className="h-3.5 w-3.5" />
+                  </button>
+                )}
+              </div>
             </div>
 
-            <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
-              {products.map((p) => (
-                <a
-                  key={p.id}
-                  href={p.url}
-                  target="_blank"
-                  rel="noopener noreferrer sponsored"
-                  className="group flex items-center justify-between gap-2 rounded-xl bg-white p-3 ring-1 ring-slate-200/80 transition-all hover:ring-teal-500"
-                >
+            {/* Subtle progress bar */}
+            <div className="mt-3 h-1.5 w-full overflow-hidden rounded-full bg-slate-200/80">
+              <div
+                className="h-full rounded-full bg-gradient-to-r from-teal-500 to-emerald-500 transition-all duration-300"
+                style={{ width: `${progressPercent}%` }}
+              />
+            </div>
+
+            {/* Checklist items */}
+            <ul className="mt-3.5 space-y-2">
+              {checklist.map((item) => {
+                const isChecked = Boolean(checkedItems[item.id]);
+                return (
+                  <li
+                    key={item.id}
+                    className={`flex items-center justify-between gap-3 rounded-xl border px-3 py-2.5 transition-all ${
+                      isChecked
+                        ? 'border-emerald-200/80 bg-emerald-50/40'
+                        : 'border-slate-200/80 bg-white hover:border-teal-300'
+                    }`}
+                  >
+                    <button
+                      type="button"
+                      onClick={() => toggleChecklistItem(item.id)}
+                      className="flex min-w-0 flex-1 items-start gap-2.5 text-left cursor-pointer"
+                    >
+                      <span
+                        className={`mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-md border transition-colors ${
+                          isChecked
+                            ? 'border-emerald-600 bg-emerald-600 text-white'
+                            : 'border-slate-300 bg-white text-transparent hover:border-teal-500'
+                        }`}
+                      >
+                        <Check className="h-3.5 w-3.5 stroke-[3]" />
+                      </span>
+                      <span className="min-w-0">
+                        <span
+                          className={`block text-xs font-bold leading-snug transition-colors ${
+                            isChecked
+                              ? 'text-slate-400 line-through'
+                              : 'text-slate-900'
+                          }`}
+                        >
+                          {item.label}
+                        </span>
+                        <span className="block text-[11px] leading-snug text-slate-500">
+                          {item.hint}
+                        </span>
+                      </span>
+                    </button>
+
+                    {item.affiliateUrl && (
+                      <a
+                        href={item.affiliateUrl}
+                        target="_blank"
+                        rel="noopener noreferrer sponsored"
+                        className="group inline-flex shrink-0 flex-col items-end rounded-lg border border-amber-200/90 bg-amber-50/70 px-2.5 py-1.5 text-right transition-all hover:border-amber-400 hover:bg-amber-100/80"
+                      >
+                        <span className="inline-flex items-center gap-1 text-[11px] font-bold text-amber-900">
+                          Amazon*
+                          <ExternalLink className="h-3 w-3 text-amber-700 transition-transform group-hover:translate-x-0.5" />
+                        </span>
+                        {item.priceHint && (
+                          <span className="text-[10px] font-medium text-amber-800/80">
+                            {item.priceHint}
+                          </span>
+                        )}
+                      </a>
+                    )}
+                  </li>
+                );
+              })}
+            </ul>
+
+            {isMultiDay && (
+              <a
+                href={getHotelAffiliateUrl(tournament.city)}
+                target="_blank"
+                rel="noopener noreferrer sponsored"
+                className="group mt-3 flex items-center justify-between gap-2 rounded-xl border border-teal-200 bg-teal-50/80 p-3 transition-all hover:border-teal-400 hover:bg-teal-50"
+              >
+                <div className="flex items-center gap-2.5">
+                  <Hotel className="h-4 w-4 shrink-0 text-teal-700" />
                   <div>
-                    <div className="text-xs font-bold text-slate-900 group-hover:text-teal-700">
-                      {p.title}
+                    <div className="text-xs font-bold text-slate-900">
+                      Unterkunft für das Turnier-Wochenende in {tournament.city} finden
                     </div>
-                    <div className="text-[11px] text-slate-500">
-                      {p.priceHint} · {p.partnerName} *
+                    <div className="text-[11px] text-slate-600">
+                      Hotels & Ferienwohnungen in der Nähe · Partner-Link *
                     </div>
                   </div>
-                  <ExternalLink className="h-3.5 w-3.5 shrink-0 text-teal-600" />
-                </a>
-              ))}
+                </div>
+                <ExternalLink className="h-3.5 w-3.5 shrink-0 text-teal-700" />
+              </a>
+            )}
 
-              {isMultiDay && (
-                <a
-                  href={getHotelAffiliateUrl(tournament.city)}
-                  target="_blank"
-                  rel="noopener noreferrer sponsored"
-                  className="group flex items-center justify-between gap-2 rounded-xl bg-teal-50/70 p-3 ring-1 ring-teal-200 transition-all hover:ring-teal-500 sm:col-span-2"
-                >
-                  <div className="flex items-center gap-2.5">
-                    <Hotel className="h-4 w-4 text-teal-700" />
-                    <div>
-                      <div className="text-xs font-bold text-slate-900">
-                        Günstige Unterkunft für das Wochenende in {tournament.city} finden
-                      </div>
-                      <div className="text-[11px] text-slate-600">
-                        Hotels & Ferienwohnungen in Hallennähe · Partner-Link *
-                      </div>
-                    </div>
-                  </div>
-                  <ExternalLink className="h-3.5 w-3.5 shrink-0 text-teal-700" />
-                </a>
-              )}
-            </div>
+            <p className="mt-3 text-[10px] leading-relaxed text-slate-500">
+              * Mit Sternchen gekennzeichnete Links sind Affiliate-Links (Amazon PartnerNet). Für dich bleibt der Preis exakt gleich – du unterstützt damit den kostenlosen Betrieb von VolleyRadar.
+            </p>
           </div>
         </div>
       </div>

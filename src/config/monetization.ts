@@ -85,6 +85,190 @@ export const AFFILIATE_PRODUCTS: AffiliateProduct[] = [
   },
 ];
 
+export interface PackingChecklistItem {
+  id: string;
+  label: string;
+  hint: string;
+  priceHint?: string;
+  affiliateUrl?: string;
+}
+
+export function getPackingChecklistForTournament(
+  surface: Surface,
+  licenseRequired: boolean,
+  isMultiDay: boolean
+): PackingChecklistItem[] {
+  const items: PackingChecklistItem[] = [];
+
+  if (licenseRequired) {
+    items.push({
+      id: 'license-pass',
+      label: 'Spielerpass / Lizenz-Nachweis',
+      hint: 'Für dieses Turnier erforderlich – digital oder ausgedruckt mitnehmen',
+    });
+  }
+
+  if (surface === 'halle') {
+    items.push(
+      {
+        id: 'mikasa-v200w',
+        label: 'Spielball (Mikasa V200W)',
+        hint: 'Offizieller Hallenball bei fast allen Vereinsturnieren',
+        priceHint: 'ab ca. 65 €',
+        affiliateUrl: amazonSearchUrl('Mikasa V200W Volleyball'),
+      },
+      {
+        id: 'knieschoner',
+        label: 'Volleyball-Knieschoner',
+        hint: 'Guter Schutz für lange Turniertage & viele Sätze',
+        priceHint: 'ab ca. 18 €',
+        affiliateUrl: amazonSearchUrl('Asics Mizuno Volleyball Knieschoner'),
+      },
+      {
+        id: 'hallenschuhe',
+        label: 'Hallenschuhe (Non-Marking)',
+        hint: 'Helle Sohle mit starkem Grip für schnelle Richtungswechsel',
+        priceHint: 'ab ca. 79 €',
+        affiliateUrl: amazonSearchUrl('Asics Gel Rocket Mizuno Volleyball Schuhe'),
+      },
+      {
+        id: 'finger-tape',
+        label: 'Finger- & Sporttape (Set)',
+        hint: 'Schneller Schutz für Finger & Gelenke zwischen den Spielen',
+        priceHint: 'ab ca. 10 €',
+        affiliateUrl: amazonSearchUrl('Sporttape Volleyball Finger Tape'),
+      },
+      {
+        id: 'trinkflasche',
+        label: 'Sport-Trinkflasche (1 Liter)',
+        hint: 'Auslauf­sicher für die Halle – spart Wege am Turniertag',
+        priceHint: 'ab ca. 14 €',
+        affiliateUrl: amazonSearchUrl('Sport Trinkflasche 1L auslaufsicher'),
+      }
+    );
+  } else if (surface === 'beach-outdoor') {
+    items.push(
+      {
+        id: 'mikasa-bv550c',
+        label: 'Beachball (Mikasa BV550C)',
+        hint: 'Offizieller Spielball der Beach-Touren & Freizeit-Cups',
+        priceHint: 'ab ca. 62 €',
+        affiliateUrl: amazonSearchUrl('Mikasa BV550C Beachvolleyball'),
+      },
+      {
+        id: 'beach-socks',
+        label: 'Neopren Beach-Socken',
+        hint: 'Schützt vor heißem Sommersand oder kühlem Morgen-Sand',
+        priceHint: 'ab ca. 19 €',
+        affiliateUrl: amazonSearchUrl('Beachvolleyball Socken Neopren Vincere'),
+      },
+      {
+        id: 'sonnenbrille',
+        label: 'Sport-Sonnenbrille (UV400)',
+        hint: 'Rutschfest beim Block & Aufschlag gegen die Sonne',
+        priceHint: 'ab ca. 22 €',
+        affiliateUrl: amazonSearchUrl('Sport Sonnenbrille polarisiert UV400 rutschfest'),
+      },
+      {
+        id: 'sonnencreme',
+        label: 'Wasserfeste Sport-Sonnencreme',
+        hint: 'Zieht schnell ein, klebt nicht am Ball und brennt nicht',
+        priceHint: 'ab ca. 9 €',
+        affiliateUrl: amazonSearchUrl('Sonnencreme Sport wasserfest LSF 50'),
+      },
+      {
+        id: 'trinkflasche-tuch',
+        label: 'Mikrofaser-Handtuch & Trinkflasche',
+        hint: 'Kompakt für die Beach-Tasche & schnell trocknend',
+        priceHint: 'ab ca. 14 €',
+        affiliateUrl: amazonSearchUrl('Mikrofaser Sporthandtuch schnelltrocknend'),
+      }
+    );
+  } else if (surface === 'beach-indoor') {
+    items.push(
+      {
+        id: 'mikasa-bv550c',
+        label: 'Beachball (Mikasa BV550C)',
+        hint: 'Offizieller Beachvolleyball für Indoor-Sand-Cups',
+        priceHint: 'ab ca. 62 €',
+        affiliateUrl: amazonSearchUrl('Mikasa BV550C Beachvolleyball'),
+      },
+      {
+        id: 'beach-socks',
+        label: 'Neopren Beach-Socken',
+        hint: 'Ideal bei kühlerem Indoor-Sand im Herbst & Winter',
+        priceHint: 'ab ca. 19 €',
+        affiliateUrl: amazonSearchUrl('Beachvolleyball Socken Neopren Vincere'),
+      },
+      {
+        id: 'finger-tape',
+        label: 'Finger- & Sporttape',
+        hint: 'Für stabilen Block & lange Winter-Beach-Serien',
+        priceHint: 'ab ca. 10 €',
+        affiliateUrl: amazonSearchUrl('Sporttape Volleyball Finger Tape'),
+      },
+      {
+        id: 'trinkflasche',
+        label: 'Sport-Trinkflasche (1 Liter)',
+        hint: 'Sanddichtes Mundstück für die Spielpausen',
+        priceHint: 'ab ca. 14 €',
+        affiliateUrl: amazonSearchUrl('Sport Trinkflasche 1L auslaufsicher'),
+      }
+    );
+  } else {
+    // rasen
+    items.push(
+      {
+        id: 'rasen-ball',
+        label: 'Outdoor- / Rasen-Volleyball',
+        hint: 'Wasserabweisend – ideal für Morgentau & Rasenplätze',
+        priceHint: 'ab ca. 24 €',
+        affiliateUrl: amazonSearchUrl('Mikasa Outdoor Volleyball wasserfest'),
+      },
+      {
+        id: 'campingstuhl',
+        label: 'Falt-Campingstuhl / Team-Decke',
+        hint: 'Gold wert für entspannte Spielpausen am Spielfeldrand',
+        priceHint: 'ab ca. 29 €',
+        affiliateUrl: amazonSearchUrl('Campingstuhl klappbar leicht Tragetasche'),
+      },
+      {
+        id: 'kuehltasche',
+        label: 'Kühltasche & Sport-Trinkflasche',
+        hint: 'Hält Getränke & Snacks den ganzen Turniertag kühl',
+        priceHint: 'ab ca. 22 €',
+        affiliateUrl: amazonSearchUrl('Kühltasche Sport faltbar isoliert'),
+      },
+      {
+        id: 'finger-tape',
+        label: 'Finger- & Sporttape (Set)',
+        hint: 'Guter Halt auch bei feuchtem Ball auf Rasen',
+        priceHint: 'ab ca. 10 €',
+        affiliateUrl: amazonSearchUrl('Sporttape Volleyball Finger Tape'),
+      },
+      {
+        id: 'sonnencreme',
+        label: 'Wasserfeste Sport-Sonnencreme',
+        hint: 'Pflicht bei langen Sommer-Rasenturnieren',
+        priceHint: 'ab ca. 9 €',
+        affiliateUrl: amazonSearchUrl('Sonnencreme Sport wasserfest LSF 50'),
+      }
+    );
+  }
+
+  if (isMultiDay) {
+    items.push({
+      id: 'powerbank',
+      label: 'Wechseltrikots & Powerbank',
+      hint: 'Für 2-Tages-Turniere: Spielplan & Ergebnisse immer griffbereit',
+      priceHint: 'ab ca. 19 €',
+      affiliateUrl: amazonSearchUrl('Anker Powerbank 10000mAh kompakt'),
+    });
+  }
+
+  return items;
+}
+
 export function getProductsForSurface(surface: Surface): AffiliateProduct[] {
   const matching = AFFILIATE_PRODUCTS.filter((p) => p.surfaces.includes(surface));
   return matching.length > 0 ? matching.slice(0, 3) : AFFILIATE_PRODUCTS.slice(0, 2);
