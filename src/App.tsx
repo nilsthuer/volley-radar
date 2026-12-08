@@ -26,11 +26,10 @@ import {
   calculateDistanceKm,
   findCityByNameOrZip,
   GERMAN_STATES,
-} from './data/thuringiaCities';
+} from './data/germanyCities';
 import liveChecksRaw from './data/liveChecks.json';
 import { INITIAL_TOURNAMENTS } from './data/tournaments';
 import { isSupabaseConfigured } from './lib/supabase';
-import type { LiveChecksReport } from './types/liveChecks';
 import {
   addRegionalAlert,
   addTournamentReminder,
@@ -46,6 +45,7 @@ import {
   saveDateOverride,
   submitTournament,
 } from './services/dataService';
+import type { LiveChecksReport } from './types/liveChecks';
 import type {
   FilterState,
   Tournament,
@@ -55,11 +55,13 @@ import type {
 
 const liveChecks = liveChecksRaw as LiveChecksReport;
 
+const PAGE_SIZE = 24;
+
 const DEFAULT_FILTERS: FilterState = {
   query: '',
   state: 'all',
   originCity: 'Erfurt',
-  radiusKm: 500,
+  radiusKm: 1000,
   surface: 'all',
   category: 'all',
   format: 'all',
@@ -81,6 +83,7 @@ export function App() {
   const [alerts, setAlerts] = useState<TournamentAlert[]>(() => loadAlerts());
 
   const [filters, setFilters] = useState<FilterState>(DEFAULT_FILTERS);
+  const [visibleLimit, setVisibleLimit] = useState(PAGE_SIZE);
   const [viewMode, setViewMode] = useState<ViewMode>('split');
   const [selectedTournamentId, setSelectedTournamentId] = useState<
     string | null
@@ -92,13 +95,16 @@ export function App() {
   const [legalMode, setLegalMode] = useState<'impressum' | 'datenschutz' | null>(null);
   const [regionMenuOpen, setRegionMenuOpen] = useState(false);
 
-  // Load submitted tournaments & reminders from Supabase (or local fallback)
   useEffect(() => {
     void loadSubmittedTournaments().then(setUserTournaments);
     void loadReminders().then(setReminders);
   }, []);
 
-  // Merge baseline + submitted tournaments + any admin date overrides
+  const updateFilters = (next: FilterState) => {
+    setFilters(next);
+    setVisibleLimit(PAGE_SIZE);
+  };
+
   const allTournaments = useMemo(() => {
     const merged = [...userTournaments, ...INITIAL_TOURNAMENTS];
     return merged.map((t) => {
@@ -115,6 +121,14 @@ export function App() {
       };
     });
   }, [userTournaments, dateOverrides]);
+
+  const stateCounts = useMemo(() => {
+    const counts: Record<string, number> = {};
+    for (const t of allTournaments) {
+      counts[t.state] = (counts[t.state] ?? 0) + 1;
+    }
+    return counts;
+  }, [allTournaments]);
 
   const selectedTournament = useMemo(
     () => allTournaments.find((t) => t.id === selectedTournamentId) ?? null,
@@ -167,7 +181,7 @@ export function App() {
       if (filters.onlyConfirmedDates && t.dateConfirmed === false) return false;
       if (
         originCityObj &&
-        filters.radiusKm < 500 &&
+        filters.radiusKm < 1000 &&
         typeof distanceKm === 'number' &&
         distanceKm > filters.radiusKm
       ) {
@@ -204,6 +218,11 @@ export function App() {
     [filteredWithDistance]
   );
 
+  const pagedItems = useMemo(
+    () => filteredWithDistance.slice(0, visibleLimit),
+    [filteredWithDistance, visibleLimit]
+  );
+
   const selectedDistance = useMemo(() => {
     if (!selectedTournament || !originCityObj) return undefined;
     return calculateDistanceKm(
@@ -215,29 +234,23 @@ export function App() {
   }, [selectedTournament, originCityObj]);
 
   const stats = useMemo(() => {
-    const thuringiaCount = allTournaments.filter(
-      (t) => t.state === 'Thüringen'
-    ).length;
-    const saxonyCount = allTournaments.filter(
-      (t) => t.state === 'Sachsen'
-    ).length;
     const confirmedCount = allTournaments.filter(
       (t) => t.dateConfirmed !== false
     ).length;
     const noLicenseCount = allTournaments.filter(
       (t) => !t.licenseRequired
     ).length;
+    const coveredStates = Object.keys(stateCounts).length;
     return {
       total: allTournaments.length,
-      thuringiaCount,
-      saxonyCount,
       confirmedCount,
       noLicenseCount,
+      coveredStates,
     };
-  }, [allTournaments]);
+  }, [allTournaments, stateCounts]);
 
   const activeRegionLabel =
-    filters.state === 'all' ? 'Thüringen & Sachsen' : filters.state;
+    filters.state === 'all' ? 'Deutschland' : filters.state;
 
   const handleAddTournament = async (t: Tournament) => {
     setUserTournaments((prev) => [t, ...prev]);
@@ -268,9 +281,9 @@ export function App() {
         <span className="inline-flex flex-wrap items-center justify-center gap-1.5">
           <Info className="h-3.5 w-3.5 text-orange-400" />
           <strong>
-            {stats.total} echte Turniere in Thüringen ({stats.thuringiaCount}) & Sachsen ({stats.saxonyCount})
+            Deutschlandweit · {stats.total} echte Turniere in allen {stats.coveredStates} Bundesländern
           </strong>{' '}
-          — Mit Termin-Erinnerung für 2027, Melde-Datenbank & Affiliate-Packliste.
+          — Mit Termin-Erinnerung für 2027, täglichem Auto-Check & kostenlosem Verein-Eintrag.
         </span>
       </div>
 
@@ -288,12 +301,12 @@ export function App() {
                   Volley<span className="text-orange-600">Radar</span>
                 </div>
                 <div className="mt-0.5 text-[11px] font-medium text-slate-500">
-                  Turnierfinder · Mitteldeutschland
+                  Turnierfinder · Alle 16 Bundesländer
                 </div>
               </div>
             </div>
 
-            {/* Expandable Region Switcher */}
+            {/* Expandable 16-State Region Switcher */}
             <div className="relative hidden md:block">
               <button
                 type="button"
@@ -301,52 +314,48 @@ export function App() {
                 className="inline-flex items-center gap-1.5 rounded-full border border-orange-200 bg-orange-50 px-3 py-1 text-xs font-semibold text-orange-800 hover:bg-orange-100 cursor-pointer"
               >
                 <span className="h-2 w-2 rounded-full bg-emerald-500" />
-                {activeRegionLabel}
+                {filters.state === 'all' ? 'Ganz Deutschland' : filters.state}
                 <ChevronDown className="h-3.5 w-3.5" />
               </button>
 
               {regionMenuOpen && (
-                <div className="absolute left-0 mt-2 w-60 rounded-2xl border border-slate-200 bg-white p-2 shadow-xl">
+                <div className="absolute left-0 mt-2 max-h-[70vh] w-64 overflow-y-auto rounded-2xl border border-slate-200 bg-white p-2 shadow-xl">
                   <div className="px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-slate-400">
-                    Bundesland / Region
+                    Bundesland wählen (16/16 aktiv)
                   </div>
-                  {GERMAN_STATES.map((st) => (
-                    <button
-                      key={st.name}
-                      type="button"
-                      disabled={!st.active}
-                      onClick={() => {
-                        if (
-                          st.id === 'all' ||
-                          st.id === 'Thüringen' ||
-                          st.id === 'Sachsen'
-                        ) {
-                          setFilters((f) => ({ ...f, state: st.id }));
-                        }
-                        setRegionMenuOpen(false);
-                      }}
-                      className={`flex w-full items-center justify-between rounded-xl px-2.5 py-2 text-xs font-semibold ${
-                        st.active
-                          ? filters.state === st.id
-                            ? 'bg-orange-50 text-orange-800 cursor-pointer'
-                            : 'text-slate-700 hover:bg-slate-50 cursor-pointer'
-                          : 'text-slate-400 cursor-not-allowed'
-                      }`}
-                    >
-                      <span>{st.name}</span>
-                      <span
-                        className={`rounded-full px-2 py-0.5 text-[10px] ${
-                          st.active
-                            ? st.countLabel === 'Neu'
-                              ? 'bg-orange-100 text-orange-700'
-                              : 'bg-emerald-100 text-emerald-700'
-                            : 'bg-slate-100 text-slate-400'
+                  {GERMAN_STATES.map((st) => {
+                    const count =
+                      st.id === 'all'
+                        ? stats.total
+                        : stateCounts[st.id] ?? 0;
+                    const isSelected = filters.state === st.id;
+                    return (
+                      <button
+                        key={st.id}
+                        type="button"
+                        onClick={() => {
+                          updateFilters({ ...filters, state: st.id });
+                          setRegionMenuOpen(false);
+                        }}
+                        className={`flex w-full items-center justify-between rounded-xl px-2.5 py-1.5 text-xs font-semibold cursor-pointer ${
+                          isSelected
+                            ? 'bg-orange-50 text-orange-800'
+                            : 'text-slate-700 hover:bg-slate-50'
                         }`}
                       >
-                        {st.countLabel}
-                      </span>
-                    </button>
-                  ))}
+                        <span>{st.name}</span>
+                        <span
+                          className={`rounded-full px-2 py-0.5 text-[10px] ${
+                            isSelected
+                              ? 'bg-orange-200/80 text-orange-900'
+                              : 'bg-slate-100 text-slate-600'
+                          }`}
+                        >
+                          {count}
+                        </span>
+                      </button>
+                    );
+                  })}
                 </div>
               )}
             </div>
@@ -389,7 +398,7 @@ export function App() {
               <span className="text-orange-600">{activeRegionLabel}</span> an einem Ort.
             </h1>
             <p className="mt-1.5 max-w-2xl text-sm text-slate-600">
-              Freizeit-, Mixed-, Beach-, Rasen- & Verbandsturniere von Erfurt und Jena bis Leipzig und Dresden – mit{' '}
+              Freizeit-, Mixed-, Beach-, Rasen- & Verbandsturniere von Flensburg bis München – sofort mit{' '}
               <strong className="font-semibold text-slate-800">
                 Voraussetzungen, Spielerpass-Check & Termin-Erinnerung per E-Mail
               </strong>
@@ -404,6 +413,12 @@ export function App() {
               <span className="text-slate-500">Turniere</span>
             </div>
             <div className="rounded-xl border border-slate-200/80 bg-white px-3 py-2 shadow-2xs">
+              <span className="font-extrabold text-emerald-600">
+                {stats.coveredStates}
+              </span>{' '}
+              <span className="text-slate-500">Bundesländer</span>
+            </div>
+            <div className="rounded-xl border border-slate-200/80 bg-white px-3 py-2 shadow-2xs">
               <span className="font-extrabold text-sky-600">
                 {stats.confirmedCount}
               </span>{' '}
@@ -413,7 +428,7 @@ export function App() {
               <span className="font-extrabold text-orange-600">
                 {stats.noLicenseCount}
               </span>{' '}
-              <span className="text-slate-500">ohne Spielerpass</span>
+              <span className="text-slate-500">ohne Pass</span>
             </div>
           </div>
         </div>
@@ -421,8 +436,10 @@ export function App() {
         {/* Filter Bar */}
         <FilterBar
           filters={filters}
-          onChange={setFilters}
-          onReset={() => setFilters(DEFAULT_FILTERS)}
+          stateCounts={stateCounts}
+          totalCount={stats.total}
+          onChange={updateFilters}
+          onReset={() => updateFilters(DEFAULT_FILTERS)}
           resultCount={filteredWithDistance.length}
         />
 
@@ -430,7 +447,7 @@ export function App() {
         <div className="mt-4 flex items-center justify-between gap-3">
           <p className="text-xs text-slate-500">
             {originCityObj
-              ? `Entfernungen berechnet ab ${originCityObj.name}${filters.radiusKm < 500 ? ` (max. ${filters.radiusKm} km)` : ''}.`
+              ? `Entfernungen berechnet ab ${originCityObj.name}${filters.radiusKm < 1000 ? ` (max. ${filters.radiusKm} km)` : ''}.`
               : 'Wähle oben einen Standort für Entfernungs- & Umkreissuche.'}
           </p>
 
@@ -483,7 +500,7 @@ export function App() {
                 selectedId={selectedTournament?.id ?? null}
                 hoveredId={hoveredId}
                 originCity={originCityObj}
-                radiusKm={filters.radiusKm < 500 ? filters.radiusKm : 0}
+                radiusKm={filters.radiusKm < 1000 ? filters.radiusKm : 0}
                 regionFilter={filters.state}
                 onSelect={(t) => setSelectedTournamentId(t.id)}
               />
@@ -513,7 +530,7 @@ export function App() {
                     <div className="mt-4 flex justify-center gap-2">
                       <button
                         type="button"
-                        onClick={() => setFilters(DEFAULT_FILTERS)}
+                        onClick={() => updateFilters(DEFAULT_FILTERS)}
                         className="rounded-xl bg-slate-900 px-4 py-2 text-xs font-semibold text-white hover:bg-slate-800 cursor-pointer"
                       >
                         Filter zurücksetzen
@@ -528,29 +545,43 @@ export function App() {
                     </div>
                   </div>
                 ) : (
-                  filteredWithDistance.map(({ tournament, distanceKm }, idx) => (
-                    <Fragment key={tournament.id}>
-                      <TournamentCard
-                        tournament={tournament}
-                        distanceKm={distanceKm}
-                        isSelected={selectedTournament?.id === tournament.id}
-                        hasReminder={reminderSet.has(tournament.id)}
-                        onSelect={() => setSelectedTournamentId(tournament.id)}
-                        onHover={setHoveredId}
-                      />
-                      {/* Tasteful In-Feed Affiliate & Partner slots */}
-                      {idx === 3 && (
-                        <div className="col-span-full">
-                          <InFeedAffiliateCard variant="gear" />
-                        </div>
-                      )}
-                      {idx === 9 && (
-                        <div className="col-span-full">
-                          <InFeedAffiliateCard variant="sponsor" />
-                        </div>
-                      )}
-                    </Fragment>
-                  ))
+                  <>
+                    {pagedItems.map(({ tournament, distanceKm }, idx) => (
+                      <Fragment key={tournament.id}>
+                        <TournamentCard
+                          tournament={tournament}
+                          distanceKm={distanceKm}
+                          isSelected={selectedTournament?.id === tournament.id}
+                          hasReminder={reminderSet.has(tournament.id)}
+                          onSelect={() => setSelectedTournamentId(tournament.id)}
+                          onHover={setHoveredId}
+                        />
+                        {idx === 3 && (
+                          <div className="col-span-full">
+                            <InFeedAffiliateCard variant="gear" />
+                          </div>
+                        )}
+                        {idx === 9 && (
+                          <div className="col-span-full">
+                            <InFeedAffiliateCard variant="sponsor" />
+                          </div>
+                        )}
+                      </Fragment>
+                    ))}
+
+                    {visibleLimit < filteredWithDistance.length && (
+                      <div className="col-span-full pt-2 text-center">
+                        <button
+                          type="button"
+                          onClick={() => setVisibleLimit((n) => n + PAGE_SIZE)}
+                          className="inline-flex items-center gap-2 rounded-2xl border border-slate-300 bg-white px-6 py-3 text-xs font-bold text-slate-800 shadow-2xs transition-colors hover:border-orange-400 hover:bg-orange-50 hover:text-orange-700 cursor-pointer"
+                        >
+                          Weitere Turniere anzeigen ({pagedItems.length} von{' '}
+                          {filteredWithDistance.length})
+                        </button>
+                      </div>
+                    )}
+                  </>
                 )}
               </div>
 
@@ -563,7 +594,7 @@ export function App() {
                       selectedId={selectedTournament?.id ?? null}
                       hoveredId={hoveredId}
                       originCity={originCityObj}
-                      radiusKm={filters.radiusKm < 500 ? filters.radiusKm : 0}
+                      radiusKm={filters.radiusKm < 1000 ? filters.radiusKm : 0}
                       regionFilter={filters.state}
                       onSelect={(t) => setSelectedTournamentId(t.id)}
                     />
@@ -583,10 +614,10 @@ export function App() {
         <div className="mx-auto flex max-w-7xl flex-col items-start justify-between gap-4 px-4 text-xs text-slate-500 sm:flex-row sm:items-center sm:px-6">
           <div>
             <div className="font-display text-sm font-extrabold text-slate-900">
-              Volley<span className="text-orange-600">Radar</span> · Thüringen & Sachsen
+              Volley<span className="text-orange-600">Radar</span> · Deutschlandweit
             </div>
             <p className="mt-0.5">
-              Gebaut für Freizeit- & Vereinsteams in Mitteldeutschland. Bald für ganz Deutschland.
+              Der Turnierfinder für Freizeit-, Mixed-, Beach-, Rasen- & Vereinsteams in allen 16 Bundesländern.
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-4 font-medium">
@@ -679,6 +710,7 @@ export function App() {
           setUserTournaments(deleteLocalSubmittedTournament(id))
         }
       />
+
       <LegalModal mode={legalMode} onClose={() => setLegalMode(null)} />
     </div>
   );

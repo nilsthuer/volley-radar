@@ -49,7 +49,7 @@ function mapDbRowToTournament(row: Record<string, unknown>): Tournament {
     startTime: String(row.start_time || '09:30'),
     city: String(row.city),
     zip: String(row.zip),
-    state: String(row.state || 'Thüringen'),
+    state: (row.state ? String(row.state) : 'Thüringen') as Tournament['state'],
     venue: String(row.venue),
     address: String(row.address),
     lat: Number(row.lat),

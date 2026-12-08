@@ -1,6 +1,10 @@
 import { CheckCircle2, PlusCircle, Sparkles, X } from 'lucide-react';
 import { type FormEvent, useState } from 'react';
-import { findCityByNameOrZip, THURINGIA_CITIES } from '../data/thuringiaCities';
+import {
+  ALL_STATE_NAMES,
+  findCityByNameOrZip,
+  GERMANY_CITIES,
+} from '../data/germanyCities';
 import type {
   Category,
   Format,
@@ -43,7 +47,7 @@ export function SubmitTournamentModal({
 
   const handleSubmit = (e: FormEvent) => {
     e.preventDefault();
-    const cityInfo = findCityByNameOrZip(cityName) ?? THURINGIA_CITIES[0];
+    const cityInfo = findCityByNameOrZip(cityName) ?? GERMANY_CITIES[0];
 
     // Slight jitter so pins in the same city don't sit on the exact same pixel
     const jitterLat = (Math.random() - 0.5) * 0.012;
@@ -183,27 +187,26 @@ export function SubmitTournamentModal({
               </div>
               <div>
                 <label className="mb-1 block text-xs font-semibold text-slate-700">
-                  Stadt (Thüringen / Sachsen) *
+                  Stadt (ganz Deutschland) *
                 </label>
                 <select
                   value={cityName}
                   onChange={(e) => setCityName(e.target.value)}
                   className="w-full rounded-xl border border-slate-200 px-3.5 py-2 text-sm focus:border-orange-500 focus:outline-none"
                 >
-                  <optgroup label="Thüringen">
-                    {THURINGIA_CITIES.filter((c) => c.state === 'Thüringen').map((c) => (
-                      <option key={c.name} value={c.name}>
-                        {c.name} ({c.zip})
-                      </option>
-                    ))}
-                  </optgroup>
-                  <optgroup label="Sachsen">
-                    {THURINGIA_CITIES.filter((c) => c.state === 'Sachsen').map((c) => (
-                      <option key={c.name} value={c.name}>
-                        {c.name} ({c.zip})
-                      </option>
-                    ))}
-                  </optgroup>
+                  {ALL_STATE_NAMES.map((st) => {
+                    const cities = GERMANY_CITIES.filter((c) => c.state === st);
+                    if (cities.length === 0) return null;
+                    return (
+                      <optgroup key={st} label={st}>
+                        {cities.map((c) => (
+                          <option key={`${st}-${c.name}`} value={c.name}>
+                            {c.name} ({c.zip})
+                          </option>
+                        ))}
+                      </optgroup>
+                    );
+                  })}
                 </select>
               </div>
             </div>

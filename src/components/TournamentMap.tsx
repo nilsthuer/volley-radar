@@ -1,7 +1,7 @@
 import L from 'leaflet';
 import { useEffect, useRef } from 'react';
-import type { CityLocation } from '../data/thuringiaCities';
-import type { Tournament } from '../types/tournament';
+import { type CityLocation, GERMAN_STATES } from '../data/germanyCities';
+import type { GermanState, Tournament } from '../types/tournament';
 import {
   CATEGORY_LABELS,
   formatTournamentDate,
@@ -15,18 +15,19 @@ interface TournamentMapProps {
   hoveredId: string | null;
   originCity: CityLocation | null;
   radiusKm: number;
-  regionFilter: 'all' | 'Thüringen' | 'Sachsen';
+  regionFilter: 'all' | GermanState;
   onSelect: (tournament: Tournament) => void;
 }
 
-const REGION_VIEWS: Record<
-  'all' | 'Thüringen' | 'Sachsen',
-  { center: [number, number]; zoom: number }
-> = {
-  all: { center: [50.96, 12.15], zoom: 7 },
-  Thüringen: { center: [50.96, 11.15], zoom: 8 },
-  Sachsen: { center: [51.02, 13.25], zoom: 8 },
-};
+function getRegionView(region: 'all' | GermanState): {
+  center: [number, number];
+  zoom: number;
+} {
+  const match = GERMAN_STATES.find((s) => s.id === region);
+  return match
+    ? { center: match.center, zoom: match.zoom }
+    : { center: [51.16, 10.45], zoom: 6 };
+}
 
 function getPinColor(t: Tournament): string {
   if (t.featured) return '#EA580C'; // Vibrant volleyball orange
@@ -61,7 +62,7 @@ export function TournamentMap({
   useEffect(() => {
     if (!containerRef.current || mapRef.current) return;
 
-    const initial = REGION_VIEWS[regionFilter];
+    const initial = getRegionView(regionFilter);
     const map = L.map(containerRef.current, {
       center: initial.center,
       zoom: initial.zoom,
@@ -88,7 +89,7 @@ export function TournamentMap({
   useEffect(() => {
     const map = mapRef.current;
     if (!map) return;
-    const view = REGION_VIEWS[regionFilter];
+    const view = getRegionView(regionFilter);
     map.setView(view.center, view.zoom, { animate: true });
   }, [regionFilter]);
 

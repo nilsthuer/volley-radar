@@ -13,18 +13,36 @@ export type RegistrationStatus =
   | 'full'
   | 'announced';
 
+export type GermanState =
+  | 'Baden-Württemberg'
+  | 'Bayern'
+  | 'Berlin'
+  | 'Brandenburg'
+  | 'Bremen'
+  | 'Hamburg'
+  | 'Hessen'
+  | 'Mecklenburg-Vorpommern'
+  | 'Niedersachsen'
+  | 'Nordrhein-Westfalen'
+  | 'Rheinland-Pfalz'
+  | 'Saarland'
+  | 'Sachsen'
+  | 'Sachsen-Anhalt'
+  | 'Schleswig-Holstein'
+  | 'Thüringen';
+
 export interface Tournament {
   id: string;
   title: string;
   organizer: string;
   date: string; // ISO YYYY-MM-DD (used for sorting; exact if dateConfirmed !== false)
-  endDate?: string; // optional multi-day tournament
-  dateConfirmed?: boolean; // true = exact confirmed date; false = recurring annual estimate
-  dateNote?: string; // e.g. "ca. Juni 2027 (jährlich)"
-  startTime: string; // e.g. "09:30" or "tba"
+  endDate?: string;
+  dateConfirmed?: boolean;
+  dateNote?: string;
+  startTime: string;
   city: string;
   zip: string;
-  state: string; // e.g. "Thüringen"
+  state: GermanState;
   venue: string;
   address: string;
   lat: number;
@@ -38,12 +56,12 @@ export interface Tournament {
   licenseNote: string;
   genderRule?: string;
   ageRule?: string;
-  entryFeeEuro: number; // 0 if unknown/tba (paired with feeNote)
+  entryFeeEuro: number;
   feeNote?: string;
   maxTeams: number;
   registeredTeams?: number;
   registrationStatus: RegistrationStatus;
-  registrationDeadline?: string; // ISO YYYY-MM-DD or text
+  registrationDeadline?: string;
   registrationUrl: string;
   contactEmail?: string;
   sourceName: string;
@@ -77,7 +95,7 @@ export interface TournamentAlert {
 
 export interface FilterState {
   query: string;
-  state: 'all' | 'Thüringen' | 'Sachsen';
+  state: 'all' | GermanState;
   originCity: string;
   radiusKm: number;
   surface: Surface | 'all';

@@ -19,29 +19,37 @@ import { fileURLToPath } from 'node:url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
-const TOURNAMENTS_FILE = path.join(ROOT, 'src', 'data', 'tournaments.ts');
+const TOURNAMENTS_DIR = path.join(ROOT, 'src', 'data', 'tournaments');
 const OUTPUT_FILE = path.join(ROOT, 'src', 'data', 'liveChecks.json');
 
 const REQUEST_TIMEOUT_MS = 9000;
-const CONCURRENCY = 5;
+const CONCURRENCY = 8;
 
-function extractTournamentTargets(tsContent) {
-  const blocks = tsContent.split(/\n  \{\n    id: '/).slice(1);
+function extractTournamentTargets() {
+  const files = fs
+    .readdirSync(TOURNAMENTS_DIR)
+    .filter((f) => f.endsWith('.ts'))
+    .sort();
   const items = [];
 
-  for (const block of blocks) {
-    const idMatch = block.match(/^([^']+)'/);
-    const titleMatch = block.match(/title:\s*'([^']+)'/);
-    const urlMatch = block.match(/registrationUrl:\s*'([^']+)'/);
-    const confirmedMatch = block.match(/dateConfirmed:\s*(true|false)/);
-    if (!idMatch || !urlMatch) continue;
+  for (const file of files) {
+    const tsContent = fs.readFileSync(path.join(TOURNAMENTS_DIR, file), 'utf8');
+    const blocks = tsContent.split(/\n  \{\n    id: '/).slice(1);
 
-    items.push({
-      id: idMatch[1],
-      title: titleMatch ? titleMatch[1] : idMatch[1],
-      url: urlMatch[1],
-      dateConfirmed: confirmedMatch ? confirmedMatch[1] === 'true' : true,
-    });
+    for (const block of blocks) {
+      const idMatch = block.match(/^([^']+)'/);
+      const titleMatch = block.match(/title:\s*'([^']+)'/);
+      const urlMatch = block.match(/registrationUrl:\s*'([^']+)'/);
+      const confirmedMatch = block.match(/dateConfirmed:\s*(true|false)/);
+      if (!idMatch || !urlMatch) continue;
+
+      items.push({
+        id: idMatch[1],
+        title: titleMatch ? titleMatch[1] : idMatch[1],
+        url: urlMatch[1],
+        dateConfirmed: confirmedMatch ? confirmedMatch[1] === 'true' : true,
+      });
+    }
   }
   return items;
 }
@@ -138,8 +146,7 @@ async function fetchUrlSafe(url) {
 }
 
 async function main() {
-  const tsContent = fs.readFileSync(TOURNAMENTS_FILE, 'utf8');
-  const targets = extractTournamentTargets(tsContent);
+  const targets = extractTournamentTargets();
 
   let previous = { checkedAt: null, results: {} };
   if (fs.existsSync(OUTPUT_FILE)) {

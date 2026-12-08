@@ -1,6 +1,6 @@
 import { Bell, CheckCircle2, Trash2, X } from 'lucide-react';
 import { type FormEvent, useState } from 'react';
-import { THURINGIA_CITIES } from '../data/thuringiaCities';
+import { ALL_STATE_NAMES, GERMANY_CITIES } from '../data/germanyCities';
 import type { Category, Surface, TournamentAlert } from '../types/tournament';
 import { CATEGORY_LABELS, SURFACE_SHORT } from '../utils/formatters';
 
@@ -102,20 +102,19 @@ export function AlertModal({
                   onChange={(e) => setCity(e.target.value)}
                   className="w-full rounded-xl border border-slate-200 px-3 py-2 text-sm"
                 >
-                  <optgroup label="Thüringen">
-                    {THURINGIA_CITIES.filter((c) => c.state === 'Thüringen').map((c) => (
-                      <option key={c.name} value={c.name}>
-                        {c.name}
-                      </option>
-                    ))}
-                  </optgroup>
-                  <optgroup label="Sachsen">
-                    {THURINGIA_CITIES.filter((c) => c.state === 'Sachsen').map((c) => (
-                      <option key={c.name} value={c.name}>
-                        {c.name}
-                      </option>
-                    ))}
-                  </optgroup>
+                  {ALL_STATE_NAMES.map((st) => {
+                    const cities = GERMANY_CITIES.filter((c) => c.state === st);
+                    if (cities.length === 0) return null;
+                    return (
+                      <optgroup key={st} label={st}>
+                        {cities.map((c) => (
+                          <option key={`${st}-${c.name}`} value={c.name}>
+                            {c.name}
+                          </option>
+                        ))}
+                      </optgroup>
+                    );
+                  })}
                 </select>
               </div>
 

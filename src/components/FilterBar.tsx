@@ -4,11 +4,23 @@ import {
   Search,
   SlidersHorizontal,
 } from 'lucide-react';
-import { THURINGIA_CITIES } from '../data/thuringiaCities';
-import type { Category, FilterState, Format, Level, Surface } from '../types/tournament';
+import {
+  ALL_STATE_NAMES,
+  GERMANY_CITIES,
+} from '../data/germanyCities';
+import type {
+  Category,
+  FilterState,
+  Format,
+  GermanState,
+  Level,
+  Surface,
+} from '../types/tournament';
 
 interface FilterBarProps {
   filters: FilterState;
+  stateCounts: Record<string, number>;
+  totalCount: number;
   onChange: (next: FilterState) => void;
   onReset: () => void;
   resultCount: number;
@@ -48,6 +60,8 @@ const LEVEL_OPTIONS: Array<{ value: Level | 'all'; label: string }> = [
 
 export function FilterBar({
   filters,
+  stateCounts,
+  totalCount,
   onChange,
   onReset,
   resultCount,
@@ -62,28 +76,23 @@ export function FilterBar({
     filters.onlyNoLicense ||
     filters.onlyOpen ||
     filters.onlyConfirmedDates ||
-    (filters.originCity !== '' && filters.radiusKm < 500);
-
-  const thuringiaCities = THURINGIA_CITIES.filter((c) => c.state === 'Thüringen');
-  const saxonyCities = THURINGIA_CITIES.filter((c) => c.state === 'Sachsen');
+    (filters.originCity !== '' && filters.radiusKm < 1000);
 
   return (
     <section className="rounded-2xl border border-slate-200/90 bg-white p-4 shadow-xs">
       {/* Row 1: Search + Location Radius */}
       <div className="grid grid-cols-1 gap-3 lg:grid-cols-12">
-        {/* Search input */}
         <div className="relative lg:col-span-5">
           <Search className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
           <input
             type="text"
             value={filters.query}
             onChange={(e) => onChange({ ...filters, query: e.target.value })}
-            placeholder="Suche nach Turnier, Verein, Stadt oder PLZ …"
+            placeholder="Suche nach Turnier, Verein, Stadt, Bundesland oder PLZ …"
             className="w-full rounded-xl border border-slate-200 bg-slate-50/70 py-2.5 pl-10 pr-4 text-sm text-slate-900 placeholder:text-slate-400 focus:border-orange-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-orange-500/20"
           />
         </div>
 
-        {/* Origin city */}
         <div className="relative lg:col-span-4">
           <MapPin className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-orange-600" />
           <select
@@ -102,24 +111,22 @@ export function FilterBar({
             className="w-full appearance-none rounded-xl border border-slate-200 bg-slate-50/70 py-2.5 pl-10 pr-8 text-sm font-medium text-slate-800 focus:border-orange-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-orange-500/20"
           >
             <option value="">Standort wählen (für Entfernung)</option>
-            <optgroup label="Thüringen">
-              {thuringiaCities.map((city) => (
-                <option key={city.name} value={city.name}>
-                  Ab {city.name} ({city.zip})
-                </option>
-              ))}
-            </optgroup>
-            <optgroup label="Sachsen">
-              {saxonyCities.map((city) => (
-                <option key={city.name} value={city.name}>
-                  Ab {city.name} ({city.zip})
-                </option>
-              ))}
-            </optgroup>
+            {ALL_STATE_NAMES.map((stateName) => {
+              const cities = GERMANY_CITIES.filter((c) => c.state === stateName);
+              if (cities.length === 0) return null;
+              return (
+                <optgroup key={stateName} label={stateName}>
+                  {cities.map((city) => (
+                    <option key={`${stateName}-${city.name}`} value={city.name}>
+                      Ab {city.name} ({city.zip})
+                    </option>
+                  ))}
+                </optgroup>
+              );
+            })}
           </select>
         </div>
 
-        {/* Radius */}
         <div className="lg:col-span-3">
           <select
             disabled={!filters.originCity}
@@ -129,12 +136,13 @@ export function FilterBar({
             }
             className="w-full rounded-xl border border-slate-200 bg-slate-50/70 px-3.5 py-2.5 text-sm font-medium text-slate-800 disabled:cursor-not-allowed disabled:opacity-50 focus:border-orange-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-orange-500/20"
           >
-            <option value={500}>Alle Entfernungen</option>
+            <option value={1000}>Alle Entfernungen (DE)</option>
             <option value={25}>Umkreis 25 km</option>
             <option value={50}>Umkreis 50 km</option>
             <option value={80}>Umkreis 80 km</option>
             <option value={120}>Umkreis 120 km</option>
             <option value={200}>Umkreis 200 km</option>
+            <option value={350}>Umkreis 350 km</option>
           </select>
         </div>
       </div>
@@ -146,14 +154,17 @@ export function FilterBar({
           onChange={(e) =>
             onChange({
               ...filters,
-              state: e.target.value as FilterState['state'],
+              state: e.target.value as 'all' | GermanState,
             })
           }
           className="rounded-xl border border-orange-200 bg-orange-50/60 px-3 py-2 text-xs font-bold text-orange-900 focus:border-orange-500 focus:outline-none"
         >
-          <option value="all">Thüringen & Sachsen</option>
-          <option value="Thüringen">Nur Thüringen</option>
-          <option value="Sachsen">Nur Sachsen</option>
+          <option value="all">Ganz Deutschland ({totalCount})</option>
+          {ALL_STATE_NAMES.map((st) => (
+            <option key={st} value={st}>
+              {st} ({stateCounts[st] ?? 0})
+            </option>
+          ))}
         </select>
 
         <select
