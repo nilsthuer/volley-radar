@@ -556,7 +556,7 @@ export function TournamentDetailModal({
               <a
                 href={getHotelAffiliateUrl(tournament.city)}
                 target="_blank"
-                rel="noopener noreferrer sponsored"
+                rel="noopener noreferrer"
                 className="group mt-3 flex items-center justify-between gap-2 rounded-xl border border-teal-200 bg-teal-50/80 p-3 transition-all hover:border-teal-400 hover:bg-teal-50"
               >
                 <div className="flex items-center gap-2.5">
@@ -566,7 +566,7 @@ export function TournamentDetailModal({
                       Unterkunft für das Turnier-Wochenende in {tournament.city} finden
                     </div>
                     <div className="text-[11px] text-slate-600">
-                      Hotels & Ferienwohnungen in der Nähe · Partner-Link *
+                      Hotels & Ferienwohnungen in der Nähe auf Booking.com
                     </div>
                   </div>
                 </div>

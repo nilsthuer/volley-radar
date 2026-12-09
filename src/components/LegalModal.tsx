@@ -115,13 +115,15 @@ export function LegalModal({ mode, onClose }: LegalModalProps) {
               </div>
               <div>
                 <h3 className="font-display text-sm font-bold text-slate-900">
-                  2. Hosting & Server-Logdaten (Vercel)
+                  2. Hosting, Server-Logdaten & anonyme Reichweitenmessung (Vercel)
                 </h3>
                 <p className="mt-1">
                   Diese Website wird über Vercel Inc. gehostet. Beim Aufruf der Seiten werden
                   technisch notwendige Zugriffsdaten (z. B. IP-Adresse, Zeitpunkt des Abrufs,
                   Browsertyp) in Server-Logfiles verarbeitet, um einen sicheren und stabilen
-                  Betrieb zu gewährleisten (Art. 6 Abs. 1 lit. f DSGVO).
+                  Betrieb zu gewährleisten (Art. 6 Abs. 1 lit. f DSGVO). Zudem nutzen wir Vercel
+                  Web Analytics zur rein anonymisierten, cookie-freien Messung von Seitenaufrufen
+                  und Herkunftsquellen (ohne Tracking über andere Websites hinweg).
                 </p>
               </div>
               <div>
