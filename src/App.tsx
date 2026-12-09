@@ -23,6 +23,12 @@ import { TournamentCard } from './components/TournamentCard';
 import { TournamentDetailModal } from './components/TournamentDetailModal';
 import { TournamentMap } from './components/TournamentMap';
 import {
+  getPathForState,
+  getStateFromPathname,
+  getStateSeoConfig,
+  STATE_SEO_LIST,
+} from './config/stateSeo';
+import {
   calculateDistanceKm,
   findCityByNameOrZip,
   GERMAN_STATES,
@@ -77,6 +83,18 @@ const DEFAULT_FILTERS: FilterState = {
 
 type ViewMode = 'split' | 'list' | 'map';
 
+function getInitialFiltersFromUrl(): FilterState {
+  if (typeof window === 'undefined') return DEFAULT_FILTERS;
+  const initialState = getStateFromPathname(window.location.pathname);
+  if (initialState === 'all') return DEFAULT_FILTERS;
+  const seo = getStateSeoConfig(initialState);
+  return {
+    ...DEFAULT_FILTERS,
+    state: initialState,
+    originCity: seo?.capitalCity ?? DEFAULT_FILTERS.originCity,
+  };
+}
+
 export function App() {
   const [userTournaments, setUserTournaments] = useState<Tournament[]>([]);
   const [pendingSubmissions, setPendingSubmissions] = useState<Tournament[]>(() =>
@@ -88,7 +106,7 @@ export function App() {
   const [reminders, setReminders] = useState<TournamentReminder[]>([]);
   const [alerts, setAlerts] = useState<TournamentAlert[]>(() => loadAlerts());
 
-  const [filters, setFilters] = useState<FilterState>(DEFAULT_FILTERS);
+  const [filters, setFilters] = useState<FilterState>(getInitialFiltersFromUrl);
   const [visibleLimit, setVisibleLimit] = useState(PAGE_SIZE);
   const [viewMode, setViewMode] = useState<ViewMode>('split');
   const [selectedTournamentId, setSelectedTournamentId] = useState<
@@ -106,7 +124,23 @@ export function App() {
     void loadReminders().then(setReminders);
   }, []);
 
+  useEffect(() => {
+    const handlePopState = () => {
+      const nextState = getStateFromPathname(window.location.pathname);
+      setFilters((prev) => ({ ...prev, state: nextState }));
+      setVisibleLimit(PAGE_SIZE);
+    };
+    window.addEventListener('popstate', handlePopState);
+    return () => window.removeEventListener('popstate', handlePopState);
+  }, []);
+
   const updateFilters = (next: FilterState) => {
+    if (next.state !== filters.state && typeof window !== 'undefined') {
+      const targetPath = getPathForState(next.state);
+      if (window.location.pathname !== targetPath) {
+        window.history.pushState({}, '', targetPath);
+      }
+    }
     setFilters(next);
     setVisibleLimit(PAGE_SIZE);
   };
@@ -258,6 +292,39 @@ export function App() {
   const activeRegionLabel =
     filters.state === 'all' ? 'Deutschland' : filters.state;
 
+  const activeStateSeo =
+    filters.state === 'all' ? undefined : getStateSeoConfig(filters.state);
+
+  useEffect(() => {
+    const baseUrl = 'https://volleyradar.de';
+    if (activeStateSeo) {
+      const count = stateCounts[activeStateSeo.state] ?? 0;
+      document.title = `Volleyballturniere in ${activeStateSeo.state} (${count} Turniere) – Halle, Beach & Mixed | VolleyRadar`;
+      const desc = document.querySelector('meta[name="description"]');
+      if (desc) {
+        desc.setAttribute('content', activeStateSeo.intro);
+      }
+      const canonical = document.querySelector('link[rel="canonical"]');
+      if (canonical) {
+        canonical.setAttribute('href', `${baseUrl}/${activeStateSeo.slug}`);
+      }
+    } else {
+      document.title =
+        'VolleyRadar – Alle Volleyballturniere in Deutschland (16 Bundesländer)';
+      const desc = document.querySelector('meta[name="description"]');
+      if (desc) {
+        desc.setAttribute(
+          'content',
+          'Finde über 200 Freizeit-, Mixed-, Hallen-, Rasen- und Beachvolleyball-Turniere in ganz Deutschland. Mit interaktiver Karte, Umkreissuche, Level-Filter und täglicher Quellprüfung.'
+        );
+      }
+      const canonical = document.querySelector('link[rel="canonical"]');
+      if (canonical) {
+        canonical.setAttribute('href', `${baseUrl}/`);
+      }
+    }
+  }, [activeStateSeo, stateCounts]);
+
   const handleAddTournament = async (t: Tournament, autoApproved: boolean) => {
     if (autoApproved) {
       setUserTournaments((prev) => [t, ...prev]);
@@ -302,7 +369,14 @@ export function App() {
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3 sm:px-6">
           {/* Logo & Region switcher */}
           <div className="flex items-center gap-3">
-            <div className="flex items-center gap-2.5">
+            <a
+              href="/"
+              onClick={(e) => {
+                e.preventDefault();
+                updateFilters({ ...DEFAULT_FILTERS });
+              }}
+              className="flex items-center gap-2.5"
+            >
               <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-orange-500 to-orange-600 text-white shadow-sm">
                 <Compass className="h-5 w-5" />
               </div>
@@ -314,7 +388,7 @@ export function App() {
                   Turnierfinder · Alle 16 Bundesländer
                 </div>
               </div>
-            </div>
+            </a>
 
             {/* Expandable 16-State Region Switcher */}
             <div className="relative hidden md:block">
@@ -403,16 +477,34 @@ export function App() {
       <div className="mx-auto max-w-7xl px-4 pt-6 sm:px-6">
         <div className="mb-5 flex flex-col justify-between gap-4 md:flex-row md:items-end">
           <div>
+            {activeStateSeo && (
+              <a
+                href="/"
+                onClick={(e) => {
+                  e.preventDefault();
+                  updateFilters({ ...filters, state: 'all' });
+                }}
+                className="mb-1.5 inline-flex items-center gap-1 text-xs font-semibold text-orange-700 hover:text-orange-800 hover:underline"
+              >
+                ← Alle 16 Bundesländer anzeigen
+              </a>
+            )}
             <h1 className="font-display text-2xl font-extrabold tracking-tight text-slate-900 sm:text-3xl">
               Alle Volleyballturniere in{' '}
               <span className="text-orange-600">{activeRegionLabel}</span> an einem Ort.
             </h1>
             <p className="mt-1.5 max-w-2xl text-sm text-slate-600">
-              Freizeit-, Mixed-, Beach-, Rasen- & Verbandsturniere von Flensburg bis München – sofort mit{' '}
-              <strong className="font-semibold text-slate-800">
-                Voraussetzungen, Spielerpass-Check & Termin-Erinnerung per E-Mail
-              </strong>
-              .
+              {activeStateSeo ? (
+                activeStateSeo.intro
+              ) : (
+                <>
+                  Freizeit-, Mixed-, Beach-, Rasen- & Verbandsturniere von Flensburg bis München – sofort mit{' '}
+                  <strong className="font-semibold text-slate-800">
+                    Voraussetzungen, Spielerpass-Check & Termin-Erinnerung per E-Mail
+                  </strong>
+                  .
+                </>
+              )}
             </p>
           </div>
 
@@ -619,9 +711,51 @@ export function App() {
         </main>
       </div>
 
-      {/* Footer with Admin & DB status */}
+      {/* Footer with 16-State SEO Directory, Admin & DB status */}
       <footer className="border-t border-slate-200 bg-white py-8">
-        <div className="mx-auto flex max-w-7xl flex-col items-start justify-between gap-4 px-4 text-xs text-slate-500 sm:flex-row sm:items-center sm:px-6">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6">
+          {/* Crawlable 16-state directory links for Google & quick navigation */}
+          <div className="mb-6 border-b border-slate-100 pb-6">
+            <h2 className="font-display text-xs font-bold uppercase tracking-wider text-slate-400">
+              Volleyballturniere nach Bundesland
+            </h2>
+            <nav
+              aria-label="Volleyballturniere nach Bundesland"
+              className="mt-3 grid grid-cols-2 gap-2 sm:grid-cols-4 lg:grid-cols-4"
+            >
+              {STATE_SEO_LIST.map((entry) => {
+                const count = stateCounts[entry.state] ?? 0;
+                const isActive = filters.state === entry.state;
+                return (
+                  <a
+                    key={entry.slug}
+                    href={`/${entry.slug}`}
+                    onClick={(e) => {
+                      e.preventDefault();
+                      updateFilters({
+                        ...filters,
+                        state: entry.state,
+                        originCity: entry.capitalCity,
+                      });
+                      window.scrollTo({ top: 0, behavior: 'smooth' });
+                    }}
+                    className={`flex items-center justify-between rounded-xl border px-3 py-2 text-xs font-semibold transition-colors ${
+                      isActive
+                        ? 'border-orange-300 bg-orange-50 text-orange-800'
+                        : 'border-slate-200/80 bg-slate-50/50 text-slate-700 hover:border-orange-300 hover:bg-orange-50/50 hover:text-orange-700'
+                    }`}
+                  >
+                    <span className="truncate">{entry.state}</span>
+                    <span className="ml-2 shrink-0 rounded-full bg-white px-2 py-0.5 text-[10px] font-bold text-slate-600 ring-1 ring-slate-200/80">
+                      {count}
+                    </span>
+                  </a>
+                );
+              })}
+            </nav>
+          </div>
+
+          <div className="flex flex-col items-start justify-between gap-4 text-xs text-slate-500 sm:flex-row sm:items-center">
           <div>
             <div className="font-display text-sm font-extrabold text-slate-900">
               Volley<span className="text-orange-600">Radar</span> · Deutschlandweit
@@ -668,6 +802,7 @@ export function App() {
             >
               Datenschutz
             </button>
+          </div>
           </div>
         </div>
       </footer>
