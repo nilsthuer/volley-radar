@@ -1,13 +1,12 @@
 #!/usr/bin/env node
 /**
- * VolleyRadar – Static 16-State SEO Page & Sitemap Generator
+ * VolleyRadar – Static 16-State SEO Page & Sitemap Generator (Autopilot-Synced)
  *
  * Runs automatically after `vite build`:
  * 1. Parses all tournament data files under src/data/tournaments/*.ts
- * 2. Generates 16 real static HTML files in dist/<slug>.html (served cleanly at /<slug> via Vercel cleanUrls)
- *    with unique <title>, <meta description>, <link rel="canonical">, OpenGraph/Twitter tags,
- *    JSON-LD CollectionPage + ItemList, and crawlable static HTML fallback inside #root.
- * 3. Adds crawlable 16-state links into dist/index.html #root fallback.
+ * 2. Applies src/data/liveChecks.json autopilot updates and automatically excludes
+ *    expired (past) and full (ausgebucht) tournaments — 100% synced with App.tsx!
+ * 3. Generates 16 real static HTML files in dist/<slug>.html (served cleanly at /<slug> via Vercel cleanUrls)
  * 4. Writes a 17-URL sitemap.xml into both dist/sitemap.xml and public/sitemap.xml.
  */
 
@@ -20,6 +19,7 @@ const ROOT = path.resolve(__dirname, '..');
 const DIST_DIR = path.join(ROOT, 'dist');
 const PUBLIC_DIR = path.join(ROOT, 'public');
 const TOURNAMENTS_DIR = path.join(ROOT, 'src', 'data', 'tournaments');
+const LIVE_CHECKS_PATH = path.join(ROOT, 'src', 'data', 'liveChecks.json');
 const BASE_URL = 'https://volleyradar.de';
 
 const STATES = [
@@ -121,6 +121,15 @@ const STATES = [
   },
 ];
 
+function getTodayIsoBerlin() {
+  return new Intl.DateTimeFormat('sv-SE', {
+    timeZone: 'Europe/Berlin',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
+  }).format(new Date());
+}
+
 function escapeHtml(str) {
   return String(str)
     .replace(/&/g, '&amp;')
@@ -129,12 +138,23 @@ function escapeHtml(str) {
     .replace(/"/g, '&quot;');
 }
 
-function extractTournaments() {
+function loadLiveChecks() {
+  if (!fs.existsSync(LIVE_CHECKS_PATH)) return { results: {} };
+  try {
+    return JSON.parse(fs.readFileSync(LIVE_CHECKS_PATH, 'utf8'));
+  } catch {
+    return { results: {} };
+  }
+}
+
+function extractActiveTournaments(todayIso, liveChecks) {
   const files = fs
     .readdirSync(TOURNAMENTS_DIR)
     .filter((f) => f.endsWith('.ts'))
     .sort();
-  const list = [];
+  const active = [];
+  let hiddenExpired = 0;
+  let hiddenFull = 0;
 
   for (const file of files) {
     const content = fs
@@ -145,16 +165,70 @@ function extractTournaments() {
     for (const block of blocks) {
       const id = block.match(/^([^']+)'/)?.[1];
       const title = block.match(/\btitle:\s*'([^']+)'/)?.[1];
-      const city = block.match(/\bcity:\s*'([^']+)'/)?.[1];
+      const city = block.match(/\bcity:\s*'([^']+)'/)?.[1] || '';
       const state = block.match(/\bstate:\s*'([^']+)'/)?.[1];
-      const surface = block.match(/\bsurface:\s*'([^']+)'/)?.[1];
-      const date = block.match(/\bdate:\s*'([^']+)'/)?.[1];
-      const organizer = block.match(/\borganizer:\s*'([^']+)'/)?.[1];
+      const surface = block.match(/\bsurface:\s*'([^']+)'/)?.[1] || 'halle';
+      let date = block.match(/\bdate:\s*'([^']+)'/)?.[1] || '';
+      let endDate = block.match(/\bendDate:\s*'([^']+)'/)?.[1] || '';
+      const confirmedRaw = block.match(/\bdateConfirmed:\s*(true|false)/)?.[1];
+      let dateConfirmed = confirmedRaw ? confirmedRaw === 'true' : true;
+      let registrationStatus =
+        block.match(/\bregistrationStatus:\s*'([^']+)'/)?.[1] || 'open';
+      let maxTeams = Number(block.match(/\bmaxTeams:\s*(\d+)/)?.[1] || 0);
+      const regRaw = block.match(/\bregisteredTeams:\s*(\d+)/)?.[1];
+      let registeredTeams = regRaw ? Number(regRaw) : null;
+      const organizer = block.match(/\borganizer:\s*'([^']+)'/)?.[1] || '';
       if (!id || !title || !state) continue;
-      list.push({ id, title, city: city || '', state, surface: surface || 'halle', date: date || '', organizer: organizer || '' });
+
+      const live = liveChecks.results?.[id];
+      if (live && live.reachable && !live.sharedPortal) {
+        const effectiveEndBefore = endDate || date;
+        const expiredBefore = Boolean(effectiveEndBefore && effectiveEndBefore < todayIso);
+        if (
+          live.suggestedDate &&
+          live.suggestedDate >= todayIso &&
+          (!dateConfirmed || expiredBefore)
+        ) {
+          date = live.suggestedDate;
+          endDate = '';
+          dateConfirmed = true;
+          if (registrationStatus === 'announced' || expiredBefore) {
+            registrationStatus = 'open';
+          }
+        }
+        if (
+          typeof live.detectedRegisteredTeams === 'number' &&
+          typeof live.detectedMaxTeams === 'number' &&
+          live.detectedMaxTeams >= 4
+        ) {
+          registeredTeams = live.detectedRegisteredTeams;
+          maxTeams = live.detectedMaxTeams;
+          if (registeredTeams >= maxTeams) {
+            registrationStatus = 'full';
+          }
+        }
+        if (live.detectedStatus) {
+          registrationStatus = live.detectedStatus;
+        }
+      }
+
+      const effectiveEnd = endDate || date;
+      if (effectiveEnd && effectiveEnd < todayIso) {
+        hiddenExpired++;
+        continue;
+      }
+      if (
+        registrationStatus === 'full' ||
+        (registeredTeams !== null && maxTeams > 0 && registeredTeams >= maxTeams)
+      ) {
+        hiddenFull++;
+        continue;
+      }
+
+      active.push({ id, title, city, state, surface, date, organizer });
     }
   }
-  return list;
+  return { active, hiddenExpired, hiddenFull };
 }
 
 function buildStateNavHtml(countsByState) {
@@ -171,8 +245,13 @@ function main() {
     throw new Error('dist/index.html not found — run vite build first.');
   }
 
+  const todayIso = getTodayIsoBerlin();
+  const liveChecks = loadLiveChecks();
   const baseHtml = fs.readFileSync(indexHtmlPath, 'utf8');
-  const tournaments = extractTournaments();
+  const { active: tournaments, hiddenExpired, hiddenFull } = extractActiveTournaments(
+    todayIso,
+    liveChecks
+  );
   const byState = new Map();
   const countsByState = new Map();
 
@@ -184,8 +263,8 @@ function main() {
 
   const stateNavHtml = buildStateNavHtml(countsByState);
 
-  // 1. Add crawlable static fallback links into dist/index.html (replaced immediately when React mounts)
-  const homeFallback = `<main style="max-width:960px;margin:0 auto;padding:24px;font-family:sans-serif"><h1>Alle Volleyballturniere in Deutschland (${tournaments.length} Turniere)</h1><p>Freizeit-, Mixed-, Hallen-, Rasen- und Beachvolleyball-Turniere in allen 16 Bundesländern mit interaktiver Karte, Umkreissuche und täglicher Quellprüfung.</p>${stateNavHtml}</main>`;
+  // 1. Add crawlable static fallback links into dist/index.html
+  const homeFallback = `<main style="max-width:960px;margin:0 auto;padding:24px;font-family:sans-serif"><h1>Alle Volleyballturniere in Deutschland (${tournaments.length} aktive Turniere)</h1><p>Freizeit-, Mixed-, Hallen-, Rasen- und Beachvolleyball-Turniere in allen 16 Bundesländern mit interaktiver Karte, Umkreissuche und täglicher Quellprüfung.</p>${stateNavHtml}</main>`;
   const updatedHomeHtml = baseHtml.replace(
     '<div id="root"></div>',
     `<div id="root">${homeFallback}</div>`
@@ -204,7 +283,7 @@ function main() {
     const pageTitle = `Volleyballturniere in ${entry.state} (${count} Turniere) – Halle, Beach & Mixed | VolleyRadar`;
     const pageDescription =
       uniqueCities.length > 0
-        ? `${count} Freizeit-, Mixed-, Hallen-, Rasen- & Beachvolleyball-Turniere in ${entry.state} (u. a. ${uniqueCities.join(', ')}). Mit interaktiver Karte, Spielerpass-Check & Termin-Erinnerung.`
+        ? `${count} aktive Freizeit-, Mixed-, Hallen-, Rasen- & Beachvolleyball-Turniere in ${entry.state} (u. a. ${uniqueCities.join(', ')}). Mit interaktiver Karte, Spielerpass-Check & Termin-Erinnerung.`
         : entry.intro;
 
     const jsonLd = {
@@ -280,13 +359,12 @@ function main() {
   }
 
   // 3. Generate 17-URL sitemap.xml in both dist/ and public/
-  const today = new Date().toISOString().slice(0, 10);
   const urlEntries = [
-    `  <url>\n    <loc>${BASE_URL}/</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>daily</changefreq>\n    <priority>1.0</priority>\n  </url>`,
+    `  <url>\n    <loc>${BASE_URL}/</loc>\n    <lastmod>${todayIso}</lastmod>\n    <changefreq>daily</changefreq>\n    <priority>1.0</priority>\n  </url>`,
     ...STATES.map((entry) => {
       const count = countsByState.get(entry.state) ?? 0;
       const priority = count >= 20 ? '0.9' : '0.8';
-      return `  <url>\n    <loc>${BASE_URL}/${entry.slug}</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>${priority}</priority>\n  </url>`;
+      return `  <url>\n    <loc>${BASE_URL}/${entry.slug}</loc>\n    <lastmod>${todayIso}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>${priority}</priority>\n  </url>`;
     }),
   ].join('\n');
 
@@ -295,7 +373,7 @@ function main() {
   fs.writeFileSync(path.join(PUBLIC_DIR, 'sitemap.xml'), sitemapXml, 'utf8');
 
   console.log(
-    `[VolleyRadar SEO] Generated ${STATES.length} static state pages + 17-URL sitemap.xml (${tournaments.length} tournaments indexed).`
+    `[VolleyRadar SEO] Generated ${STATES.length} static state pages + 17-URL sitemap.xml (${tournaments.length} active, ${hiddenExpired} expired hidden, ${hiddenFull} full hidden).`
   );
 }
 

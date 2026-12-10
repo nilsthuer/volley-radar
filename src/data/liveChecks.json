@@ -1,108 +1,153 @@
 {
-  "checkedAt": "2026-12-10T07:34:13.281Z",
+  "checkedAt": "2026-12-10T15:26:14.287Z",
   "totalTournaments": 202,
   "uniqueSources": 114,
-  "reachableSources": 94,
-  "changedCount": 49,
+  "reachableSources": 96,
+  "changedCount": 69,
   "results": {
     "hamburg-beach-hamburg-airdom-winter-2027": {
       "url": "https://www.beachhamburg.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "0f614ac8ed8a",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "hamburg-stadtpark-suedstrand-cup-2027": {
       "url": "https://www.hvbv.de",
       "reachable": false,
       "httpStatus": 403,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "hamburg-gbt-elite-2027": {
       "url": "https://www.germanbeachtour.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
-      "contentHash": "ac8840c27c76",
-      "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "sharedPortal": true,
+      "contentHash": "6d6205be8683",
+      "pageChanged": true,
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "hamburg-gbt-stopp-2-2027": {
       "url": "https://www.germanbeachtour.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
-      "contentHash": "ac8840c27c76",
-      "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "sharedPortal": true,
+      "contentHash": "6d6205be8683",
+      "pageChanged": true,
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "hamburg-hvbv-mixed-hobby-cup-2027": {
       "url": "https://www.hvbv.de",
       "reachable": false,
       "httpStatus": 403,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "bremen-1860-beach-mixed-cup-2027": {
       "url": "https://www.bremen1860.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "cce6cabb87b4",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "bremen-tv-eiche-horn-junior-cup-2027": {
       "url": "https://www.eiche-volleyball.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "1a06d38bb920",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "bremen-tag-des-volleyballs-mixed-2027": {
       "url": "https://www.nwvv.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
-      "contentHash": "e499074d58dc",
-      "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "sharedPortal": true,
+      "contentHash": "ac02e9979b3b",
+      "pageChanged": true,
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "bremen-atsv-habenhausen-quattro-beach-2027": {
       "url": "https://www.atsvhabenhausen.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
-      "contentHash": "11165e829ebe",
-      "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "sharedPortal": false,
+      "contentHash": "674021a9a0f8",
+      "pageChanged": true,
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "norderney-white-sands-festival-2027": {
       "url": "https://www.whitesandsfestival.de",
@@ -111,352 +156,517 @@
       "foundDates2027": [
         "16.05.2027"
       ],
+      "foundFutureDates": [
+        "2026-12-11",
+        "2027-05-16"
+      ],
+      "suggestedDate": "2027-05-16",
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
-      "contentHash": "892a4d4b6ea8",
+      "sharedPortal": false,
+      "contentHash": "4aabf42bed54",
       "pageChanged": true,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "cuxhaven-mahrenholz-beach-cup-2027": {
       "url": "https://www.cux-beach.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [
+        "2026-12-19"
+      ],
+      "suggestedDate": "2026-12-19",
       "detectedStatus": "open",
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "664e0f19c727",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "borkum-beach-days-nwvv-2027": {
       "url": "https://www.nwvv.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
-      "contentHash": "e499074d58dc",
-      "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "sharedPortal": true,
+      "contentHash": "ac02e9979b3b",
+      "pageChanged": true,
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "hannover-neue-presse-beach-cup-2027": {
       "url": "https://www.nwvv.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
-      "contentHash": "e499074d58dc",
-      "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "sharedPortal": true,
+      "contentHash": "ac02e9979b3b",
+      "pageChanged": true,
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "rotenburg-volleypalooza-2027": {
       "url": "https://www.strandgold-rotenburg.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "69b7bcf2fb8e",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "oldenburg-mixed-beach-cup-2027": {
       "url": "https://www.nwvv.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
-      "contentHash": "e499074d58dc",
-      "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "sharedPortal": true,
+      "contentHash": "ac02e9979b3b",
+      "pageChanged": true,
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "goettingen-braunschweig-nwvv-cup-2027": {
       "url": "https://www.nwvv.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
-      "contentHash": "e499074d58dc",
-      "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "sharedPortal": true,
+      "contentHash": "ac02e9979b3b",
+      "pageChanged": true,
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "st-peter-ording-rock-the-beach-2027": {
       "url": "https://www.shvv.de",
       "reachable": false,
       "httpStatus": 403,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": true,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "fehmarn-flens-beach-tour-finale-2027": {
       "url": "https://www.shvv.de",
       "reachable": false,
       "httpStatus": 403,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": true,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "kiel-beachclub-mixed-shvv-2027": {
       "url": "https://www.beachclubkiel.com",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "590b951dde2c",
       "pageChanged": true,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "luebeck-buniamshof-mixed-cup-2027": {
       "url": "https://www.vsg-luebeck.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "f268e78f6b50",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "eckernfoerde-flens-a-cup-2027": {
       "url": "https://www.shvv.de",
       "reachable": false,
       "httpStatus": 403,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": true,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "flensburg-wassersleben-beach-nospa-2027": {
       "url": "https://www.shvv.de",
       "reachable": false,
       "httpStatus": 403,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": true,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "laboe-dm-u19-beach-2027": {
       "url": "https://www.shvv.de",
       "reachable": false,
       "httpStatus": 403,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": true,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "usedom-beachcup-weltgroesstes-2027": {
       "url": "https://www.usedom-beachcup.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
-      "contentHash": "ac64555fd35c",
+      "sharedPortal": false,
+      "contentHash": "3645070dbdf1",
       "pageChanged": true,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "warnemuende-an-bagger-cup-2027": {
       "url": "https://www.vmv24.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
-      "detectedStatus": "open",
+      "foundFutureDates": [],
+      "suggestedDate": null,
+      "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
-      "contentHash": "f5e7e29604c4",
+      "sharedPortal": true,
+      "contentHash": "d2d459eb337c",
       "pageChanged": true,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "greifswald-beachcup-2027": {
       "url": "https://www.beachcup-greifswald.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": "open",
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "c1e2360a8f7b",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "schwerin-swerimed-beachcup-2027": {
       "url": "https://www.vmv24.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
-      "detectedStatus": "open",
+      "foundFutureDates": [],
+      "suggestedDate": null,
+      "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
-      "contentHash": "f5e7e29604c4",
+      "sharedPortal": true,
+      "contentHash": "d2d459eb337c",
       "pageChanged": true,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "stralsund-vmv-mixed-cup-2027": {
       "url": "https://www.vmv24.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
-      "detectedStatus": "open",
+      "foundFutureDates": [],
+      "suggestedDate": null,
+      "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
-      "contentHash": "f5e7e29604c4",
+      "sharedPortal": true,
+      "contentHash": "d2d459eb337c",
       "pageChanged": true,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "magdeburg-citybeach-neustaedter-see-2027": {
       "url": "https://www.vvsa-volleyball.de",
       "reachable": false,
       "httpStatus": 403,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": true,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "magdeburg-usc-hochschul-mixed-2027": {
       "url": "https://www.vvsa-volleyball.de",
       "reachable": false,
       "httpStatus": 403,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": true,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "halle-beach-republic-mixed-2027": {
       "url": "https://www.vvsa-volleyball.de",
       "reachable": false,
       "httpStatus": 403,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": true,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "halle-mixed-and-match-2027": {
       "url": "https://www.vvsa-volleyball.de",
       "reachable": false,
       "httpStatus": 403,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": true,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "dessau-vvsa-beach-cup-2027": {
       "url": "https://www.vvsa-volleyball.de",
       "reachable": false,
       "httpStatus": 403,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": true,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "wernigerode-harz-freizeit-cup-2027": {
       "url": "https://www.vvsa-volleyball.de",
       "reachable": false,
       "httpStatus": 403,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": true,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "wittenberg-elbestadt-cup-2027": {
       "url": "https://www.vvsa-volleyball.de",
       "reachable": false,
       "httpStatus": 403,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": true,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "berlin-beachmitte-winter-mixed-2027": {
       "url": "https://www.beachmitte.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
-      "contentHash": "8c2fd0f87f27",
+      "sharedPortal": false,
+      "contentHash": "4f7212a33b07",
       "pageChanged": true,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "berlin-east61-indoor-fun-2027": {
       "url": "https://www.east61.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "e191d7e3d19d",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "berlin-gbt-stopp-1-2027": {
       "url": "https://www.germanbeachtour.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
-      "contentHash": "ac8840c27c76",
-      "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "sharedPortal": true,
+      "contentHash": "6d6205be8683",
+      "pageChanged": true,
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "berlin-gbt-stopp-2-2027": {
       "url": "https://www.germanbeachtour.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
-      "contentHash": "ac8840c27c76",
-      "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "sharedPortal": true,
+      "contentHash": "6d6205be8683",
+      "pageChanged": true,
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "berlin-vvb-beach-tour-c-cup-2027": {
       "url": "https://www.beachvolleybb.de",
       "reachable": false,
       "httpStatus": 403,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "berlin-fvb-freizeit-mixed-2027": {
       "url": "https://www.freizeitvolleyball.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "8e7349a5c7ae",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "cottbus-beachvolley-cup-2027": {
       "url": "https://www.beachvolleycupcottbus.de",
@@ -466,66 +676,99 @@
         "04.06.2027",
         "06.06.2027"
       ],
+      "foundFutureDates": [
+        "2027-06-04",
+        "2027-06-06"
+      ],
+      "suggestedDate": "2027-06-04",
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "76a476f47edf",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "potsdam-volkspark-beach-cup-2027": {
       "url": "https://www.volkspark-potsdam.de",
       "reachable": false,
       "httpStatus": 0,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "potsdam-oktobercup-mixed-2027": {
       "url": "https://www.sc-potsdam.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
-      "contentHash": "d6bdc93b507b",
+      "sharedPortal": false,
+      "contentHash": "9bee91ec0e52",
       "pageChanged": true,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "koenigs-wusterhausen-beach-league-2027": {
       "url": "https://www.beachvolleybb.de",
       "reachable": false,
       "httpStatus": 403,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "oranienburg-bbvv-freizeit-lm-2027": {
       "url": "https://www.bvv-online.de",
       "reachable": false,
       "httpStatus": 403,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "brandenburg-lotto-pokal-2027": {
       "url": "https://www.bvv-online.de",
       "reachable": false,
       "httpStatus": 403,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "aschheim-muenchen-cbc-indoor-jan-2027": {
       "url": "https://www.volleyball-freizeit.de",
@@ -535,11 +778,19 @@
         "01.05.2027",
         "02.05.2027"
       ],
+      "foundFutureDates": [
+        "2027-05-01",
+        "2027-05-02"
+      ],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
-      "contentHash": "3a308195777c",
+      "sharedPortal": false,
+      "contentHash": "cfe9d6da8bb9",
       "pageChanged": true,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "aschheim-muenchen-cbc-quattro-feb-2027": {
       "url": "https://www.volleyball-freizeit.de",
@@ -549,121 +800,189 @@
         "01.05.2027",
         "02.05.2027"
       ],
+      "foundFutureDates": [
+        "2027-05-01",
+        "2027-05-02"
+      ],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
-      "contentHash": "3a308195777c",
+      "sharedPortal": false,
+      "contentHash": "cfe9d6da8bb9",
       "pageChanged": true,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "muenchen-munich-smash-rasen-2027": {
       "url": "https://www.esv-muenchen-volleyball.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "02b4a4fb82c3",
       "pageChanged": true,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "muenchen-jonescup-rasen-2027": {
       "url": "https://www.jonescup.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
-      "detectedStatus": "open",
+      "foundFutureDates": [],
+      "suggestedDate": null,
+      "detectedStatus": "full",
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "301425011094",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "muenchen-gbt-stopp-1-2027": {
       "url": "https://www.germanbeachtour.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
-      "contentHash": "ac8840c27c76",
-      "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "sharedPortal": true,
+      "contentHash": "6d6205be8683",
+      "pageChanged": true,
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "muenchen-gbt-stopp-2-2027": {
       "url": "https://www.germanbeachtour.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
-      "contentHash": "ac8840c27c76",
-      "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "sharedPortal": true,
+      "contentHash": "6d6205be8683",
+      "pageChanged": true,
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "muenchen-bavarian-beach-cup-2027": {
       "url": "https://www.bavarianbeachcup.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "917f53d558f7",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "moemlingen-internationales-freiluft-2027": {
       "url": "https://www.tv-moemlingen.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "d5393d63eddf",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "regensburg-freizeitliga-donaustauf-2027": {
       "url": "https://www.mixedvolleyball.net",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
-      "contentHash": "ecf7085fbe25",
+      "sharedPortal": false,
+      "contentHash": "ca5bc9c05f5c",
       "pageChanged": true,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "nuernberg-franken-bvv-beach-basic-2027": {
       "url": "https://www.volley.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
-      "detectedStatus": "full",
+      "foundFutureDates": [
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-13"
+      ],
+      "suggestedDate": null,
+      "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
-      "contentHash": "3f8fd9b1310f",
+      "sharedPortal": true,
+      "contentHash": "110228317caa",
       "pageChanged": true,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "wuerzburg-augsburg-bvv-freizeit-2027": {
       "url": "https://www.volley.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
-      "detectedStatus": "full",
+      "foundFutureDates": [
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-13"
+      ],
+      "suggestedDate": null,
+      "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
-      "contentHash": "3f8fd9b1310f",
+      "sharedPortal": true,
+      "contentHash": "110228317caa",
       "pageChanged": true,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "esslingen-gbt-premiere-2027": {
       "url": "https://www.germanbeachtour.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
-      "contentHash": "ac8840c27c76",
-      "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "sharedPortal": true,
+      "contentHash": "6d6205be8683",
+      "pageChanged": true,
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "stuttgart-grass-ball-open-2027": {
       "url": "https://www.grass-ball-open.de",
@@ -673,11 +992,19 @@
         "03.07.2027",
         "20.05.2027"
       ],
+      "foundFutureDates": [
+        "2027-05-20",
+        "2027-07-03"
+      ],
+      "suggestedDate": "2027-07-03",
       "detectedStatus": "open",
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "1158a8e63266",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "untersteinbach-rasen-gross-turnier-2027": {
       "url": "https://www.tsv-untersteinbach.de",
@@ -690,275 +1017,434 @@
         "16.05.2027",
         "06.06.2027"
       ],
+      "foundFutureDates": [
+        "2026-12-19",
+        "2027-01-06",
+        "2027-01-23",
+        "2027-03-19",
+        "2027-05-16",
+        "2027-06-06"
+      ],
+      "suggestedDate": "2027-05-16",
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "07a984f97d6f",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "karlsruhe-bergdorf-beach-cup-2027": {
       "url": "https://www.bergdorf-cup.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
-      "contentHash": "ac913204b345",
-      "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "sharedPortal": false,
+      "contentHash": "cfefc144f619",
+      "pageChanged": true,
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "heidelberg-beachcup-neckarwiese-2027": {
       "url": "https://www.beachvolleyball-bawue.de",
       "reachable": false,
       "httpStatus": 403,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": true,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "freiburg-bawue-beach-tour-2027": {
       "url": "https://www.beachvolleyball-bawue.de",
       "reachable": false,
       "httpStatus": 403,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": true,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "ulm-ssv-1846-bawue-beach-2027": {
       "url": "https://www.beachvolleyball-bawue.de",
       "reachable": false,
       "httpStatus": 403,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": true,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "konstanz-bodensee-beach-tour-2027": {
       "url": "https://www.beachvolleyball-bawue.de",
       "reachable": false,
       "httpStatus": 403,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": true,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "karlsruhe-tus-rueppurr-bawue-beach-2027": {
       "url": "https://www.beachvolleyball-bawue.de",
       "reachable": false,
       "httpStatus": 403,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": true,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "kempten-bvv-beach-masters-k1-2027": {
       "url": "https://www.beachcup-kempten.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "f8fd460cd0e9",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "kempten-charity-beach-jugend-2027": {
       "url": "https://www.beachcup-kempten.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "f8fd460cd0e9",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "ingolstadt-bvv-beach-masters-2027": {
       "url": "https://www.volleyball.bayern",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [
+        "2026-12-10"
+      ],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
-      "contentHash": "7a469ba54224",
+      "sharedPortal": true,
+      "contentHash": "80a7c1b6d98e",
       "pageChanged": true,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "krumbach-beach-arena-open-2027": {
       "url": "https://www.tsv1863krumbach.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "97a93b43d149",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "schweinfurt-tg-hobbyturnier-2027": {
       "url": "https://www.turngemeinde-schweinfurt.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "96ab413717a5",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "ebersberg-bvv-beach-masters-2027": {
       "url": "https://www.volleyball.bayern",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [
+        "2026-12-10"
+      ],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
-      "contentHash": "7a469ba54224",
+      "sharedPortal": true,
+      "contentHash": "80a7c1b6d98e",
       "pageChanged": true,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "fuerth-bvv-beach-masters-2027": {
       "url": "https://www.volleyball.bayern",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [
+        "2026-12-10"
+      ],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
-      "contentHash": "7a469ba54224",
+      "sharedPortal": true,
+      "contentHash": "80a7c1b6d98e",
       "pageChanged": true,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "rosenheim-bvv-beach-chiemgau-2027": {
       "url": "https://www.volleyball.bayern",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [
+        "2026-12-10"
+      ],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
-      "contentHash": "7a469ba54224",
+      "sharedPortal": true,
+      "contentHash": "80a7c1b6d98e",
       "pageChanged": true,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "augsburg-friedberg-bvv-basic-expert-2027": {
       "url": "https://www.volley.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
-      "detectedStatus": "full",
+      "foundFutureDates": [
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-13"
+      ],
+      "suggestedDate": null,
+      "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
-      "contentHash": "3f8fd9b1310f",
+      "sharedPortal": true,
+      "contentHash": "110228317caa",
       "pageChanged": true,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "passau-uni-donau-mixed-cup-2027": {
       "url": "https://www.volley.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
-      "detectedStatus": "full",
+      "foundFutureDates": [
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-13"
+      ],
+      "suggestedDate": null,
+      "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
-      "contentHash": "3f8fd9b1310f",
+      "sharedPortal": true,
+      "contentHash": "110228317caa",
       "pageChanged": true,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "bayreuth-bamberg-oberfranken-mixed-2027": {
       "url": "https://www.volley.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
-      "detectedStatus": "full",
+      "foundFutureDates": [
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-13"
+      ],
+      "suggestedDate": null,
+      "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
-      "contentHash": "3f8fd9b1310f",
+      "sharedPortal": true,
+      "contentHash": "110228317caa",
       "pageChanged": true,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "lohhof-sv-nachwuchs-damen-cup-2027": {
       "url": "https://www.volleyball.bayern",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [
+        "2026-12-10"
+      ],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
-      "contentHash": "7a469ba54224",
+      "sharedPortal": true,
+      "contentHash": "80a7c1b6d98e",
       "pageChanged": true,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "muenchen-bayerische-beach-meisterschaft-2027": {
       "url": "https://www.volleyball.bayern",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [
+        "2026-12-10"
+      ],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
-      "contentHash": "7a469ba54224",
+      "sharedPortal": true,
+      "contentHash": "80a7c1b6d98e",
       "pageChanged": true,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "schwaebisch-gmuend-playa-de-gamundia-2027": {
       "url": "https://www.schwaebisch-gmuend.de",
       "reachable": false,
       "httpStatus": 403,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "schwaebisch-hall-city-beach-a-plus-2027": {
       "url": "https://www.beachvolleyball-bawue.de",
       "reachable": false,
       "httpStatus": 403,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": true,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "rottenburg-tv-beach-stadtmeisterschaft-2027": {
       "url": "https://www.tv-rottenburg.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
-      "detectedStatus": "full",
+      "foundFutureDates": [],
+      "suggestedDate": null,
+      "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "39b133e6d97d",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "tuebingen-tsg-neckar-mixed-beach-2027": {
       "url": "https://www.beachvolleyball-bawue.de",
       "reachable": false,
       "httpStatus": 403,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": true,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "stuttgart-vlw-mixed-pokal-meisterschaft-2027": {
       "url": "https://www.vlw-online.de",
       "reachable": false,
       "httpStatus": 403,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": true,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "stuttgart-tsv-heumaden-sommer-freizeit-2027": {
       "url": "https://www.tsv-heumaden.de",
@@ -969,176 +1455,262 @@
         "30.03.2027",
         "18.05.2027"
       ],
-      "detectedStatus": "full",
+      "foundFutureDates": [
+        "2027-01-23",
+        "2027-03-30",
+        "2027-05-18"
+      ],
+      "suggestedDate": null,
+      "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "607941d30de8",
       "pageChanged": true,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "langenbeutingen-heilbronn-freizeit-rasen-2027": {
       "url": "https://www.vlw-online.de",
       "reachable": false,
       "httpStatus": 403,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": true,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "ravensburg-tsb-oberschwaben-beach-2027": {
       "url": "https://www.beachvolleyball-bawue.de",
       "reachable": false,
       "httpStatus": 403,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": true,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "biberach-tg-oberschwaben-cup-2027": {
       "url": "https://www.vlw-online.de",
       "reachable": false,
       "httpStatus": 403,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": true,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "mannheim-eppelheim-bawue-beach-2027": {
       "url": "https://www.beachvolleyball-bawue.de",
       "reachable": false,
       "httpStatus": 403,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": true,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "neuffen-alb-beach-cup-2027": {
       "url": "https://www.beachvolleyball-bawue.de",
       "reachable": false,
       "httpStatus": 403,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": true,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "offenburg-vc-ortenau-cups-2027": {
       "url": "https://www.sbvv-online.de",
       "reachable": false,
       "httpStatus": 403,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "friedrichshafen-vfb-bodensee-jugend-2027": {
       "url": "https://www.vfb-volleyball.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [
+        "2026-12-12"
+      ],
+      "suggestedDate": "2026-12-12",
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "3db53a674a90",
       "pageChanged": true,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "aalen-ostalb-goeppingen-hobby-pokal-2027": {
       "url": "https://www.vlw-online.de",
       "reachable": false,
       "httpStatus": 403,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": true,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "gera-mix-33-2026": {
       "url": "https://www.tsv1886.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "db47ecbb71bf",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "schmalkalden-weihnacht-damen-2026": {
       "url": "https://www.schmalkalder-volleyballverein.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
-      "contentHash": "309b53e9c8e7",
+      "sharedPortal": true,
+      "contentHash": "9ed3f775dc32",
       "pageChanged": true,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "schmalkalden-weihnacht-herren-2026": {
       "url": "https://www.schmalkalder-volleyballverein.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
-      "contentHash": "309b53e9c8e7",
+      "sharedPortal": true,
+      "contentHash": "9ed3f775dc32",
       "pageChanged": true,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "schmalkalden-weihnacht-mixed-2026": {
       "url": "https://www.schmalkalder-volleyballverein.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
-      "contentHash": "309b53e9c8e7",
+      "sharedPortal": true,
+      "contentHash": "9ed3f775dc32",
       "pageChanged": true,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "weimar-allerletzte-2026": {
       "url": "https://www.hsv-weimar.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "81c0b72496ab",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "tvv-seniorenmeisterschaft-2027": {
       "url": "https://www.tv-v.de",
       "reachable": false,
       "httpStatus": 403,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": true,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "erfurt-blumenstadt-cup-u14-2027": {
       "url": "https://www.erfurt-volleyball.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "91ce1040fa35",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "ec-open-koelleda-2027": {
       "url": "https://www.ec-thueringen.de",
@@ -1151,33 +1723,57 @@
         "10.02.2027",
         "06.03.2027"
       ],
+      "foundFutureDates": [
+        "2026-12-18",
+        "2026-12-31",
+        "2027-01-31",
+        "2027-02-10",
+        "2027-02-13",
+        "2027-02-20",
+        "2027-02-26",
+        "2027-03-06"
+      ],
+      "suggestedDate": "2027-02-10",
       "detectedStatus": "open",
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "145303bfe7fc",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "geraberg-24h-turnier-2027": {
       "url": "https://www.sv08-geraberg.de",
       "reachable": false,
       "httpStatus": 0,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "sonneberg-poser-mixed-cup-2027": {
       "url": "https://www.volleyball-sonneberg.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "8eec99483d64",
       "pageChanged": true,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "apolda-schloss-cup-mixed-2027": {
       "url": "https://www.vc-schloss-apolda.de",
@@ -1190,363 +1786,537 @@
         "13.03.2027",
         "17.04.2027"
       ],
+      "foundFutureDates": [
+        "2026-12-12",
+        "2026-12-19",
+        "2026-12-27",
+        "2027-01-23",
+        "2027-02-13",
+        "2027-02-20",
+        "2027-03-13",
+        "2027-04-17"
+      ],
+      "suggestedDate": "2027-04-17",
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "a9b379283d73",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "gotha-beachopening-sbt-2027": {
       "url": "https://www.tv-v.de",
       "reachable": false,
       "httpStatus": 403,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": true,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "blankenhain-beach-cup-sbt-2027": {
       "url": "https://www.tv-v.de",
       "reachable": false,
       "httpStatus": 403,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": true,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "hildburghausen-wegra-junior-cup-2027": {
       "url": "https://www.vc-hila.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
-      "detectedStatus": "full",
+      "foundFutureDates": [],
+      "suggestedDate": null,
+      "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "c47a3243a486",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "bad-liebenstein-otto-scharfenberg-2027": {
       "url": "https://www.medizin-bali.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "f7e1315169ba",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "jena-hanfriedturnier-2027": {
       "url": "https://www.usvjena.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
-      "contentHash": "d369ad61001a",
+      "sharedPortal": false,
+      "contentHash": "d09e58fe0a6d",
       "pageChanged": true,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "neudietendorf-electronic-beach-cup-2027": {
       "url": "https://www.tv-v.de",
       "reachable": false,
       "httpStatus": 403,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": true,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "erfurt-swe-beach-cup-2027": {
       "url": "https://www.tv-v.de",
       "reachable": false,
       "httpStatus": 403,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": true,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "jena-schott-beach-c-cup-2027": {
       "url": "https://www.tv-v.de",
       "reachable": false,
       "httpStatus": 403,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": true,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "soemmerda-alltimebeachers-cup-2027": {
       "url": "https://www.tv-v.de",
       "reachable": false,
       "httpStatus": 403,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": true,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "gera-gvc-beach-c-cup-2027": {
       "url": "https://www.geraer-vc.de",
-      "reachable": false,
-      "httpStatus": 0,
+      "reachable": true,
+      "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
-      "contentHash": null,
+      "sharedPortal": false,
+      "contentHash": "2588158b3cfc",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "gera-beach-marktplatz-2027": {
       "url": "https://www.gera-beach.com",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "5027d5aae9df",
       "pageChanged": true,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "poessneck-senioren-beach-2027": {
       "url": "https://www.sv-poessneck.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "cda64cf74aa8",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "gera-koestritzer-beach-cup-2027": {
       "url": "https://www.tv-v.de",
       "reachable": false,
       "httpStatus": 403,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": true,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "suhl-beach-landesmeisterschaft-2027": {
       "url": "https://www.tv-v.de",
       "reachable": false,
       "httpStatus": 403,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": true,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "erfurt-tag-des-volleyballs-2027": {
       "url": "https://www.tv-v.de",
       "reachable": false,
       "httpStatus": 403,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": true,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "hildburghausen-wegra-cup-2027": {
       "url": "https://www.vc-hila.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
-      "detectedStatus": "full",
+      "foundFutureDates": [],
+      "suggestedDate": null,
+      "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "c47a3243a486",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "altenburg-ran-ans-netz-2027": {
       "url": "https://www.vc-altenburg.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "6dfdf7bea79d",
       "pageChanged": true,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "leinefelde-stadtturnier-2027": {
       "url": "https://www.tv-v.de",
       "reachable": false,
       "httpStatus": 403,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": true,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "arnstadt-nikolausturnier-34-2027": {
       "url": "https://www.tsv-arnstadt-volleyball.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "f45101714045",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "leipzig-winter-beach-cup-2027": {
       "url": "https://www.nordstern-leipzig.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "ab109410bf70",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "leipzig-htwk-semester-mixed-2027": {
       "url": "https://www.htwk-leipzig.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
-      "contentHash": "6d6977430feb",
+      "sharedPortal": false,
+      "contentHash": "82eb1a94e7f9",
       "pageChanged": true,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "zwickau-lichtenstein-jugend-hobbymix-2027": {
       "url": "https://www.jupfa-zwickau.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
-      "contentHash": "a1b6e1310b6b",
-      "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "sharedPortal": false,
+      "contentHash": "a9c6eee5aeec",
+      "pageChanged": true,
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "chemnitz-himmelblauer-wanderpokal-2027": {
       "url": "https://www.ssvb.org",
       "reachable": false,
       "httpStatus": 403,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": true,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "ssvb-jugend-sachsenmeisterschaft-2027": {
       "url": "https://www.ssvb.org",
       "reachable": false,
       "httpStatus": 403,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": true,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "zwickau-muldestaedter-turnier-2027": {
       "url": "https://www.gsv-zwickau.de",
       "reachable": false,
       "httpStatus": 0,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "leipzig-beachl-hobby-serie-2027": {
       "url": "https://www.beachl.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
-      "detectedStatus": "few_spots",
+      "foundFutureDates": [],
+      "suggestedDate": null,
+      "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
-      "contentHash": "c2c7567be3b6",
-      "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "sharedPortal": false,
+      "contentHash": "d3d948dcfd47",
+      "pageChanged": true,
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "leipzig-beachl-ssvb-b-cup-2027": {
       "url": "https://www.ssvb.org",
       "reachable": false,
       "httpStatus": 403,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": true,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "leipzig-lipsiade-jugend-beach-2027": {
       "url": "https://www.beachl.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
-      "detectedStatus": "few_spots",
+      "foundFutureDates": [],
+      "suggestedDate": null,
+      "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
-      "contentHash": "c2c7567be3b6",
-      "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "sharedPortal": false,
+      "contentHash": "d3d948dcfd47",
+      "pageChanged": true,
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "dresden-dssv-cup-beach-2027": {
       "url": "https://www.dresdnerssv-beach.de",
       "reachable": false,
       "httpStatus": 0,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
-      "contentHash": null,
+      "sharedPortal": false,
+      "contentHash": "b514ec455096",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "dresden-firmen-mixed-beach-cup-2027": {
       "url": "https://www.dresdnerssv-beach.de",
       "reachable": false,
       "httpStatus": 0,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
-      "contentHash": null,
+      "sharedPortal": false,
+      "contentHash": "b514ec455096",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "chemnitz-wildcup-beach-2027": {
       "url": "https://www.ssvb.org",
       "reachable": false,
       "httpStatus": 403,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": true,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "dresden-sachsenmeisterschaft-beach-2027": {
       "url": "https://www.ssvb.org",
       "reachable": false,
       "httpStatus": 403,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": true,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "chemnitz-sunny-volley-cup-2027": {
       "url": "https://www.volleyballfreak.de",
@@ -1559,88 +2329,139 @@
         "4.4.2027",
         "11.4.2027"
       ],
+      "foundFutureDates": [
+        "2026-12-20",
+        "2027-02-28",
+        "2027-03-14",
+        "2027-03-20",
+        "2027-04-04",
+        "2027-04-11",
+        "2027-04-18",
+        "2027-05-09"
+      ],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "8fb131de2d27",
       "pageChanged": true,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "dresden-cvjm-mitternachtsturnier-2027": {
       "url": "https://www.cvjm-sachsen.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "9979ce764c35",
       "pageChanged": true,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "borna-weihnachts-mixed-2026": {
       "url": "https://www.einheit-borna.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "657c0a3e6c8d",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "annaberg-ehemaligen-weihnacht-2026": {
       "url": "https://www.landkreis-gymnasium.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [
+        "2026-12-11"
+      ],
+      "suggestedDate": "2026-12-11",
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "a8e5356632f6",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "sebnitz-neujahrsturnier-2027": {
       "url": "https://www.ssvb.org",
       "reachable": false,
       "httpStatus": 403,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": true,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "aue-breitenbrunn-evjuau-2027": {
       "url": "https://www.kirche-aue.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "949c64b80115",
       "pageChanged": true,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "chemnitz-ssv-hobby-mixed-2027": {
       "url": "https://www.ssv-chemnitz.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "1fa1bd44c3d1",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "leipzig-hobbyliga-pokalfinale-2027": {
       "url": "https://www.sveutritzsch.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "c090d22df569",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "freiberg-swg-volleyballturnier-2027": {
       "url": "https://www.wohnungsgesellschaft.de",
@@ -1649,66 +2470,98 @@
       "foundDates2027": [
         "01.04.2027"
       ],
+      "foundFutureDates": [
+        "2027-04-01"
+      ],
+      "suggestedDate": "2027-04-01",
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "720d249a4f3f",
       "pageChanged": true,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "markkleeberg-volkssport-turnier-2027": {
       "url": "https://www.sveutritzsch.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "c090d22df569",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "radebeul-opi-rainer-cup-2027": {
       "url": "https://www.shatterhands.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "e07c7dfb575f",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "dresden-wsv-fettbemmchen-2027": {
       "url": "https://www.wsv-gorbitz.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "f34ef2621def",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "chemnitz-seniorensportspiele-2027": {
       "url": "https://www.usg-chemnitz.org",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "cbdcd7e2ecf1",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "freiberg-unisport-lessingwiese-2027": {
       "url": "https://www.tu-freiberg.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "168d23452cf9",
       "pageChanged": true,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "zittau-hszg-open-air-2027": {
       "url": "https://www.hszg.de",
@@ -1721,154 +2574,235 @@
         "15.01.2027",
         "19.01.2027"
       ],
+      "foundFutureDates": [
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2027-01-11",
+        "2027-01-12"
+      ],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "157ceb350eb2",
       "pageChanged": true,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "coswig-koetitzer-beach-cup-2027": {
       "url": "https://www.kreissportbund-meissen.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [
+        "2026-12-10"
+      ],
+      "suggestedDate": "2026-12-10",
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
-      "contentHash": "66ef1e96e669",
-      "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "sharedPortal": false,
+      "contentHash": "be255248b88b",
+      "pageChanged": true,
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "limbach-lo-volleys-flamingo-cup-2027": {
       "url": "https://www.lo-volleys.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "3131605b9ab9",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "dresden-langebrueck-beach-c-cup-2027": {
       "url": "https://www.ssvb.org",
       "reachable": false,
       "httpStatus": 403,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": true,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "bautzen-volleyballnacht-2027": {
       "url": "https://www.msvbautzen04.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "198409cae474",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "dresden-dsv-herbst-volleycup-2027": {
       "url": "https://www.dsv1953ev.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "717e69ebe456",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "plauen-nikolausturnier-2027": {
       "url": "https://www.vc-treuen.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "d9fc796bfdaa",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "nordhausen-suedharzer-juniors-beach-2027": {
       "url": "https://www.tv-v.de",
       "reachable": false,
       "httpStatus": 403,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": true,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "ilmenau-tu-beach-hochschulsport-2027": {
       "url": "https://www.tv-v.de",
       "reachable": false,
       "httpStatus": 403,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": true,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "duesseldorf-gbt-2027": {
       "url": "https://www.germanbeachtour.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
-      "contentHash": "ac8840c27c76",
-      "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "sharedPortal": true,
+      "contentHash": "6d6205be8683",
+      "pageChanged": true,
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "dortmund-dm-beach-2027": {
       "url": "https://www.germanbeachtour.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
-      "contentHash": "ac8840c27c76",
-      "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "sharedPortal": true,
+      "contentHash": "6d6205be8683",
+      "pageChanged": true,
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "duesseldorf-tg1881-volksgarten-fun-2027": {
       "url": "https://www.tg1881.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "1abdf43690cf",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "witten-blue-beach-wvv-tour-2027": {
       "url": "https://www.beachvolleyball.nrw",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
-      "contentHash": "182823b711b6",
+      "sharedPortal": true,
+      "contentHash": "6799cc08058e",
       "pageChanged": true,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "huerth-koeln-sandkasten-beach-cup-2027": {
       "url": "https://www.beachbase.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "9383da4dcace",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "muenster-tg-ratten-cup-2027": {
       "url": "https://www.tg-muenster.de",
@@ -1878,11 +2812,20 @@
         "08.01.2027",
         "12.03.2027"
       ],
+      "foundFutureDates": [
+        "2026-12-12",
+        "2027-01-08",
+        "2027-03-12"
+      ],
+      "suggestedDate": "2027-03-12",
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "6ccc5a50eb57",
       "pageChanged": true,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "bielefeld-bpi-rasencup-2027": {
       "url": "https://www.volleyball.nrw",
@@ -1893,11 +2836,20 @@
         "20.02.2027",
         "27.02.2027"
       ],
+      "foundFutureDates": [
+        "2027-02-20",
+        "2027-02-27",
+        "2027-07-31"
+      ],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": true,
       "contentHash": "c4feb112f20a",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "aachen-rwth-hochschul-mixed-2027": {
       "url": "https://www.rwth-aachen.de",
@@ -1906,132 +2858,198 @@
       "foundDates2027": [
         "11.01.2027"
       ],
+      "foundFutureDates": [
+        "2026-12-10",
+        "2026-12-12",
+        "2027-01-11"
+      ],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
-      "contentHash": "1d8427dcee8c",
+      "sharedPortal": false,
+      "contentHash": "f61b287f4399",
       "pageChanged": true,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "paderborn-vor-cup-jugend-2027": {
       "url": "https://www.vor-paderborn.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "26de55fafd26",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "borken-nrw-cup-damen-2027": {
       "url": "https://www.dshs-snowtrex-koeln.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "683582e07cc6",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "burbach-dresselndorfer-freiluft-2027": {
       "url": "https://www.volleyballer.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
-      "contentHash": "f7597f6fc34b",
+      "sharedPortal": false,
+      "contentHash": "1377f8251e79",
       "pageChanged": true,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "bensheim-bergstraesser-turnier-2027": {
       "url": "https://www.tsv-auerbach-volleyball.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "283c03077ee3",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "darmstadt-dsw-vorbereitungsturnier-2027": {
       "url": "https://www.dswvolleyball.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "8ae1389f2926",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "frankfurt-hvv-beach-tour-goldstein-2027": {
       "url": "https://www.hvv-beach.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": true,
       "contentHash": "1e9ca567fdd1",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "wiesbaden-nero-cups-jugend-2027": {
       "url": "https://www.hessen-volley.de",
       "reachable": false,
       "httpStatus": 403,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "wiesbaden-breckenheim-erdbeer-turnier-2027": {
       "url": "https://www.blaugelb-wiesbaden.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [
+        "2026-12-10"
+      ],
+      "suggestedDate": "2026-12-10",
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
-      "contentHash": "0d7fc2cb523c",
+      "sharedPortal": false,
+      "contentHash": "88e6e9a62456",
       "pageChanged": true,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "kassel-hvv-beach-nordhessen-2027": {
       "url": "https://www.hvv-beach.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": true,
       "contentHash": "1e9ca567fdd1",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "marburg-giessen-hvv-beach-waldgirmes-2027": {
       "url": "https://www.hvv-beach.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": true,
       "contentHash": "1e9ca567fdd1",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "konz-trier-internationales-mixed-2027": {
       "url": "https://www.tgkonzvolleyball.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "ccde7b8b1039",
       "pageChanged": true,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "trier-trimmelter-sv-beach-cup-2027": {
       "url": "https://www.trimmelter-sv.de",
@@ -2040,121 +3058,178 @@
       "foundDates2027": [
         "31.01.2027"
       ],
+      "foundFutureDates": [
+        "2027-01-31"
+      ],
+      "suggestedDate": "2027-01-31",
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
-      "contentHash": "adbc5696d84b",
+      "sharedPortal": false,
+      "contentHash": "dc256b3ebc8f",
       "pageChanged": true,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "hassloch-pfalz-beach-jedermann-2027": {
       "url": "https://www.vbc-hassloch.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
-      "detectedStatus": "full",
+      "foundFutureDates": [],
+      "suggestedDate": null,
+      "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "f10608ef8c21",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "speyer-pfalz-beach-tour-2027": {
       "url": "https://www.vvrp.de",
       "reachable": false,
       "httpStatus": 403,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "germersheim-suedpfalz-beach-mixed-2027": {
       "url": "https://www.volleyball-germersheim.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
-      "detectedStatus": "full",
+      "foundFutureDates": [],
+      "suggestedDate": null,
+      "detectedStatus": "waitlist",
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "c2293fa68a7f",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "mainz-vsv-rheinhessen-mixed-2027": {
       "url": "https://www.vvrp.de",
       "reachable": false,
       "httpStatus": 403,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "saarbruecken-sigi-barth-familienturnier-2027": {
       "url": "https://www.bfs-saarvolley.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "10fa237eb6bb",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "saarbruecken-atsv-sommer-beach-2027": {
       "url": "https://www.atsvvolleyball.de",
       "reachable": false,
       "httpStatus": 403,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "st-wendel-beach-event-2027": {
       "url": "https://www.volley-saar.de",
       "reachable": false,
       "httpStatus": 403,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": true,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "lebach-tv-jugend-hallen-beach-2027": {
       "url": "https://www.volley-saar.de",
       "reachable": false,
       "httpStatus": 403,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": true,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "saarlouis-schwarzenholz-beach-mixed-2027": {
       "url": "https://www.volley-saar.de",
       "reachable": false,
       "httpStatus": 403,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": true,
       "contentHash": null,
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "halle-westf-haller-cup-2027": {
       "url": "https://www.sc-halle.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "558d294d8855",
       "pageChanged": true,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "bonn-ssf-btv-wvv-beach-2027": {
       "url": "https://www.btv1860.de",
@@ -2163,33 +3238,51 @@
       "foundDates2027": [
         "06.01.2027"
       ],
+      "foundFutureDates": [
+        "2026-12-23",
+        "2027-01-06"
+      ],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "569c49034953",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "essen-vv-humann-jugend-vorbereitung-2027": {
       "url": "https://www.vvhumann.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "caceadc2411e",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "moers-msc-niederrhein-cup-2027": {
       "url": "https://www.moerser-sportclub.de",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": false,
       "contentHash": "06c6173b1038",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "detmold-djk-bfs-bezirkscup-2027": {
       "url": "https://www.volleyball.nrw",
@@ -2200,11 +3293,20 @@
         "20.02.2027",
         "27.02.2027"
       ],
+      "foundFutureDates": [
+        "2027-02-20",
+        "2027-02-27",
+        "2027-07-31"
+      ],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": true,
       "contentHash": "c4feb112f20a",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "minden-wvv-bfs-cup-ravensberg-2027": {
       "url": "https://www.volleyball.nrw",
@@ -2215,11 +3317,20 @@
         "20.02.2027",
         "27.02.2027"
       ],
+      "foundFutureDates": [
+        "2027-02-20",
+        "2027-02-27",
+        "2027-07-31"
+      ],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": true,
       "contentHash": "c4feb112f20a",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "dueren-rheinland-vorbereitung-mixed-2027": {
       "url": "https://www.volleyball.nrw",
@@ -2230,11 +3341,20 @@
         "20.02.2027",
         "27.02.2027"
       ],
+      "foundFutureDates": [
+        "2027-02-20",
+        "2027-02-27",
+        "2027-07-31"
+      ],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": true,
       "contentHash": "c4feb112f20a",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "wuppertal-bergisches-land-mixed-2027": {
       "url": "https://www.volleyball.nrw",
@@ -2245,11 +3365,20 @@
         "20.02.2027",
         "27.02.2027"
       ],
+      "foundFutureDates": [
+        "2027-02-20",
+        "2027-02-27",
+        "2027-07-31"
+      ],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": true,
       "contentHash": "c4feb112f20a",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "bochum-ruhrgebiet-rasen-plausch-2027": {
       "url": "https://www.volleyball.nrw",
@@ -2260,11 +3389,20 @@
         "20.02.2027",
         "27.02.2027"
       ],
+      "foundFutureDates": [
+        "2027-02-20",
+        "2027-02-27",
+        "2027-07-31"
+      ],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": true,
       "contentHash": "c4feb112f20a",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "siegen-olpe-bfs-mixed-pokal-2027": {
       "url": "https://www.volleyball.nrw",
@@ -2275,11 +3413,20 @@
         "20.02.2027",
         "27.02.2027"
       ],
+      "foundFutureDates": [
+        "2027-02-20",
+        "2027-02-27",
+        "2027-07-31"
+      ],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": true,
       "contentHash": "c4feb112f20a",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "krefeld-viersen-niederrhein-hobby-2027": {
       "url": "https://www.volleyball.nrw",
@@ -2290,33 +3437,52 @@
         "20.02.2027",
         "27.02.2027"
       ],
+      "foundFutureDates": [
+        "2027-02-20",
+        "2027-02-27",
+        "2027-07-31"
+      ],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
+      "sharedPortal": true,
       "contentHash": "c4feb112f20a",
       "pageChanged": false,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "koeln-wvv-beach-tour-damen-2027": {
       "url": "https://www.beachvolleyball.nrw",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
-      "contentHash": "182823b711b6",
+      "sharedPortal": true,
+      "contentHash": "6799cc08058e",
       "pageChanged": true,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     },
     "oberhausen-vest-ruhr-beach-2027": {
       "url": "https://www.beachvolleyball.nrw",
       "reachable": true,
       "httpStatus": 200,
       "foundDates2027": [],
+      "foundFutureDates": [],
+      "suggestedDate": null,
       "detectedStatus": null,
+      "detectedRegisteredTeams": null,
+      "detectedMaxTeams": null,
       "spotsHint": null,
-      "contentHash": "182823b711b6",
+      "sharedPortal": true,
+      "contentHash": "6799cc08058e",
       "pageChanged": true,
-      "checkedAt": "2026-12-10T07:34:13.281Z"
+      "checkedAt": "2026-12-10T15:26:14.287Z"
     }
   }
 }

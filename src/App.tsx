@@ -61,6 +61,12 @@ import type {
   TournamentAlert,
   TournamentReminder,
 } from './types/tournament';
+import {
+  applyAutopilotUpdate,
+  getTodayIsoBerlin,
+  isTournamentExpired,
+  isTournamentFull,
+} from './utils/tournamentAutopilot';
 
 const liveChecks = liveChecksRaw as LiveChecksReport;
 
@@ -145,22 +151,58 @@ export function App() {
     setVisibleLimit(PAGE_SIZE);
   };
 
-  const allTournaments = useMemo(() => {
+  const todayIso = useMemo(() => getTodayIsoBerlin(), []);
+
+  const allMergedTournaments = useMemo(() => {
     const merged = [...userTournaments, ...INITIAL_TOURNAMENTS];
-    return merged.map((t) => {
-      const override = dateOverrides[t.id];
-      if (!override) return t;
-      return {
-        ...t,
-        date: override.date,
-        endDate: override.endDate,
-        startTime: override.startTime ?? t.startTime,
-        dateConfirmed: override.dateConfirmed,
-        dateNote: override.dateConfirmed ? undefined : t.dateNote,
-        registrationStatus: override.registrationStatus,
-      };
-    });
-  }, [userTournaments, dateOverrides]);
+    return merged.map((t) =>
+      applyAutopilotUpdate(
+        t,
+        liveChecks.results?.[t.id],
+        dateOverrides[t.id],
+        todayIso
+      )
+    );
+  }, [userTournaments, dateOverrides, todayIso]);
+
+  const { activeTournaments, hiddenExpiredCount, hiddenFullCount } = useMemo(() => {
+    const active: Tournament[] = [];
+    let expired = 0;
+    let full = 0;
+
+    for (const t of allMergedTournaments) {
+      if (isTournamentExpired(t, todayIso)) {
+        expired++;
+        continue;
+      }
+      if (isTournamentFull(t)) {
+        full++;
+        continue;
+      }
+      active.push(t);
+    }
+
+    return {
+      activeTournaments: active,
+      hiddenExpiredCount: expired,
+      hiddenFullCount: full,
+    };
+  }, [allMergedTournaments, todayIso]);
+
+  const allTournaments = activeTournaments;
+
+  const lastAutoCheckLabel = useMemo(() => {
+    if (!liveChecks.checkedAt) return null;
+    try {
+      return new Intl.DateTimeFormat('de-DE', {
+        day: '2-digit',
+        month: '2-digit',
+        year: 'numeric',
+      }).format(new Date(liveChecks.checkedAt));
+    } catch {
+      return null;
+    }
+  }, []);
 
   const stateCounts = useMemo(() => {
     const counts: Record<string, number> = {};
@@ -358,9 +400,9 @@ export function App() {
         <span className="inline-flex flex-wrap items-center justify-center gap-1.5">
           <Info className="h-3.5 w-3.5 text-orange-400" />
           <strong>
-            Deutschlandweit · {stats.total} echte Turniere in allen {stats.coveredStates} Bundesländern
+            Deutschlandweit · {stats.total} aktive Turniere in allen {stats.coveredStates} Bundesländern
           </strong>{' '}
-          — Mit Termin-Erinnerung für 2027, täglichem Auto-Check & kostenlosem Verein-Eintrag.
+          — Voll-Autopilot{lastAutoCheckLabel ? ` (geprüft am ${lastAutoCheckLabel})` : ''}: vergangene & ausgebuchte Turniere werden automatisch entfernt.
         </span>
       </div>
 
@@ -762,6 +804,11 @@ export function App() {
             </div>
             <p className="mt-0.5">
               Der Turnierfinder für Freizeit-, Mixed-, Beach-, Rasen- & Vereinsteams in allen 16 Bundesländern.
+              {(hiddenExpiredCount > 0 || hiddenFullCount > 0) && (
+                <span className="ml-1 text-slate-400">
+                  (Automatisch ausgeblendet: {hiddenExpiredCount} vergangene, {hiddenFullCount} ausgebuchte)
+                </span>
+              )}
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-4 font-medium">
@@ -832,7 +879,7 @@ export function App() {
 
       <AdminModal
         open={adminOpen}
-        tournaments={allTournaments}
+        tournaments={allMergedTournaments}
         userTournaments={userTournaments}
         pendingSubmissions={pendingSubmissions}
         reminders={reminders}
