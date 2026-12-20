@@ -165,44 +165,13 @@ export function App() {
     );
   }, [userTournaments, dateOverrides, todayIso]);
 
-  const { activeTournaments, hiddenExpiredCount, hiddenFullCount } = useMemo(() => {
-    const active: Tournament[] = [];
-    let expired = 0;
-    let full = 0;
-
-    for (const t of allMergedTournaments) {
-      if (isTournamentExpired(t, todayIso)) {
-        expired++;
-        continue;
-      }
-      if (isTournamentFull(t)) {
-        full++;
-        continue;
-      }
-      active.push(t);
-    }
-
-    return {
-      activeTournaments: active,
-      hiddenExpiredCount: expired,
-      hiddenFullCount: full,
-    };
-  }, [allMergedTournaments, todayIso]);
-
-  const allTournaments = activeTournaments;
-
-  const lastAutoCheckLabel = useMemo(() => {
-    if (!liveChecks.checkedAt) return null;
-    try {
-      return new Intl.DateTimeFormat('de-DE', {
-        day: '2-digit',
-        month: '2-digit',
-        year: 'numeric',
-      }).format(new Date(liveChecks.checkedAt));
-    } catch {
-      return null;
-    }
-  }, []);
+  const allTournaments = useMemo(
+    () =>
+      allMergedTournaments.filter(
+        (t) => !isTournamentExpired(t, todayIso) && !isTournamentFull(t)
+      ),
+    [allMergedTournaments, todayIso]
+  );
 
   const stateCounts = useMemo(() => {
     const counts: Record<string, number> = {};
@@ -402,7 +371,7 @@ export function App() {
           <strong>
             Deutschlandweit · {stats.total} aktive Turniere in allen {stats.coveredStates} Bundesländern
           </strong>{' '}
-          — Voll-Autopilot{lastAutoCheckLabel ? ` (geprüft am ${lastAutoCheckLabel})` : ''}: vergangene & ausgebuchte Turniere werden automatisch entfernt.
+          — Immer aktuell · Alle Infos & Anmeldung direkt beim Verein.
         </span>
       </div>
 
@@ -804,11 +773,6 @@ export function App() {
             </div>
             <p className="mt-0.5">
               Der Turnierfinder für Freizeit-, Mixed-, Beach-, Rasen- & Vereinsteams in allen 16 Bundesländern.
-              {(hiddenExpiredCount > 0 || hiddenFullCount > 0) && (
-                <span className="ml-1 text-slate-400">
-                  (Automatisch ausgeblendet: {hiddenExpiredCount} vergangene, {hiddenFullCount} ausgebuchte)
-                </span>
-              )}
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-4 font-medium">
