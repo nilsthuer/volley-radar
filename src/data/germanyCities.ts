@@ -99,6 +99,7 @@ export const GERMANY_CITIES: CityLocation[] = [
   { name: 'Wernigerode', zip: '38855', lat: 51.8347, lng: 10.7853, state: 'Sachsen-Anhalt' },
   { name: 'Lutherstadt Wittenberg', zip: '06886', lat: 51.8661, lng: 12.6468, state: 'Sachsen-Anhalt' },
   { name: 'Stendal', zip: '39576', lat: 52.6051, lng: 11.8593, state: 'Sachsen-Anhalt' },
+  { name: 'Hüttenrode / Blankenburg (Harz)', zip: '38889', lat: 51.7664, lng: 10.9036, state: 'Sachsen-Anhalt' },
 
   // Berlin
   { name: 'Berlin', zip: '10115', lat: 52.5200, lng: 13.4050, state: 'Berlin' },
@@ -128,6 +129,9 @@ export const GERMANY_CITIES: CityLocation[] = [
   { name: 'Cuxhaven', zip: '27472', lat: 53.8617, lng: 8.6942, state: 'Niedersachsen' },
   { name: 'Norderney', zip: '26548', lat: 53.7082, lng: 7.1476, state: 'Niedersachsen' },
   { name: 'Borkum', zip: '26757', lat: 53.5882, lng: 6.6665, state: 'Niedersachsen' },
+  { name: 'Langeoog', zip: '26465', lat: 53.7483, lng: 7.4792, state: 'Niedersachsen' },
+  { name: 'Vechelde', zip: '38159', lat: 52.2614, lng: 10.3703, state: 'Niedersachsen' },
+  { name: 'Schüttorf', zip: '48465', lat: 52.3211, lng: 7.2244, state: 'Niedersachsen' },
   { name: 'Rotenburg (Wümme)', zip: '27356', lat: 53.1114, lng: 9.4036, state: 'Niedersachsen' },
 
   // Schleswig-Holstein
@@ -171,6 +175,7 @@ export const GERMANY_CITIES: CityLocation[] = [
   { name: 'Siegen', zip: '57072', lat: 50.8748, lng: 8.0243, state: 'Nordrhein-Westfalen' },
   { name: 'Krefeld', zip: '47798', lat: 51.3388, lng: 6.5853, state: 'Nordrhein-Westfalen' },
   { name: 'Oberhausen', zip: '46045', lat: 51.4963, lng: 6.8638, state: 'Nordrhein-Westfalen' },
+  { name: 'Hagen', zip: '58095', lat: 51.3671, lng: 7.4633, state: 'Nordrhein-Westfalen' },
 
   // Hessen
   { name: 'Frankfurt am Main', zip: '60311', lat: 50.1109, lng: 8.6821, state: 'Hessen' },
@@ -181,6 +186,9 @@ export const GERMANY_CITIES: CityLocation[] = [
   { name: 'Gießen', zip: '35390', lat: 50.5841, lng: 8.6784, state: 'Hessen' },
   { name: 'Marburg', zip: '35037', lat: 50.8022, lng: 8.7668, state: 'Hessen' },
   { name: 'Fulda', zip: '36037', lat: 50.5558, lng: 9.6808, state: 'Hessen' },
+  { name: 'Liederbach am Taunus', zip: '65835', lat: 50.1228, lng: 8.4878, state: 'Hessen' },
+  { name: 'Frankenberg (Eder)', zip: '35066', lat: 51.0581, lng: 8.7950, state: 'Hessen' },
+  { name: 'Neukirchen (Knüll)', zip: '34626', lat: 50.8694, lng: 9.3408, state: 'Hessen' },
 
   // Rheinland-Pfalz
   { name: 'Mainz', zip: '55116', lat: 49.9929, lng: 8.2473, state: 'Rheinland-Pfalz' },
@@ -192,6 +200,7 @@ export const GERMANY_CITIES: CityLocation[] = [
   { name: 'Germersheim', zip: '76726', lat: 49.2186, lng: 8.3669, state: 'Rheinland-Pfalz' },
   { name: 'Kaiserslautern', zip: '67655', lat: 49.4401, lng: 7.7491, state: 'Rheinland-Pfalz' },
   { name: 'Worms', zip: '67547', lat: 49.6341, lng: 8.3507, state: 'Rheinland-Pfalz' },
+  { name: 'Sinzig', zip: '53489', lat: 50.5447, lng: 7.2511, state: 'Rheinland-Pfalz' },
 
   // Saarland
   { name: 'Saarbrücken', zip: '66111', lat: 49.2402, lng: 6.9969, state: 'Saarland' },
@@ -220,6 +229,7 @@ export const GERMANY_CITIES: CityLocation[] = [
   { name: 'Passau', zip: '94032', lat: 48.5667, lng: 13.4319, state: 'Bayern' },
   { name: 'Bayreuth', zip: '95444', lat: 49.9456, lng: 11.5713, state: 'Bayern' },
   { name: 'Unterschleißheim / Lohhof', zip: '85716', lat: 48.2782, lng: 11.5752, state: 'Bayern' },
+  { name: 'Unterhaching / Ottobrunn', zip: '82008', lat: 48.0658, lng: 11.6164, state: 'Bayern' },
 
   // Baden-Württemberg
   { name: 'Stuttgart', zip: '70173', lat: 48.7758, lng: 9.1829, state: 'Baden-Württemberg' },
@@ -242,6 +252,7 @@ export const GERMANY_CITIES: CityLocation[] = [
   { name: 'Neuffen', zip: '72639', lat: 48.5542, lng: 9.3765, state: 'Baden-Württemberg' },
   { name: 'Offenburg', zip: '77652', lat: 48.4735, lng: 7.9448, state: 'Baden-Württemberg' },
   { name: 'Aalen', zip: '73430', lat: 48.8378, lng: 10.0933, state: 'Baden-Württemberg' },
+  { name: 'Hülben', zip: '72584', lat: 48.5186, lng: 9.4050, state: 'Baden-Württemberg' },
 ];
 
 // Alias for backwards compatibility
